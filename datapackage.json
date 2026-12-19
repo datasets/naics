@@ -137,6 +137,10 @@
           {
             "calculate": "toNumber(datum.national_industries)",
             "as": "n"
+          },
+          {
+            "calculate": "{'11':'Agriculture & forestry','21':'Mining & oil/gas','22':'Utilities','23':'Construction','31-33':'Manufacturing','42':'Wholesale','44-45':'Retail','48-49':'Transport & storage','51':'Information','52':'Finance & insurance','53':'Real estate','54':'Professional services','55':'Management','56':'Admin & waste services','61':'Education','62':'Health care','71':'Arts & recreation','72':'Accommodation & food','81':'Other services','92':'Public administration'}[datum.sector_code]",
+            "as": "short"
           }
         ],
         "mark": {
@@ -145,19 +149,21 @@
         },
         "encoding": {
           "y": {
-            "field": "sector",
+            "field": "short",
             "type": "nominal",
             "sort": "-x",
             "axis": {
               "title": null,
-              "labelLimit": 330
+              "labelLimit": 150,
+              "labelFontSize": 11
             }
           },
           "x": {
             "field": "n",
             "type": "quantitative",
             "axis": {
-              "title": "Six-digit industries"
+              "title": "Six-digit industries",
+              "tickCount": 5
             }
           },
           "tooltip": [
