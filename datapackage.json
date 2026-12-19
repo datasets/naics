@@ -1,7 +1,7 @@
 {
   "name": "naics",
   "title": "NAICS 2022: North American Industry Codes and Titles",
-  "description": "Every code in the 2022 North American Industry Classification System (NAICS), the standard US agencies use to classify businesses: 2,125 codes from 20 sectors down to 1,012 detailed national industries, each with its title, level, parent code, sector and official description. Manufacturing alone holds a third of the detailed industries. From the US Census Bureau.",
+  "description": "Manufacturing alone holds a third of the 1,012 detailed industries in the 2022 North American Industry Classification System (NAICS), the standard US agencies use to classify businesses. Every one of its 2,125 codes, from 20 sectors down to the detailed national industries, with title, level, parent code, sector and official description, from the US Census Bureau.",
   "licenses": [
     {
       "name": "US-PD",
@@ -141,7 +141,7 @@
         ],
         "mark": {
           "type": "bar",
-          "color": "#0369a1"
+          "color": "#111827"
         },
         "encoding": {
           "y": {
