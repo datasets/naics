@@ -28,6 +28,8 @@ def rows(name, skip):
 def main():
     struct = rows("2022_NAICS_Structure.xlsx", 3)
     desc = {str(r[0]).strip(): (r[2] or "").strip() for r in rows("2022_NAICS_Descriptions.xlsx", 1)}
+    # The workbook has the literal text "NULL" for four-digit groups with a single five-digit child
+    desc = {k: "" if v == "NULL" else v for k, v in desc.items()}
     check = {str(r[1]).strip() for r in rows("2-6_digit_2022_Codes.xlsx", 2) if r[0] is not None}
     sectors = {}
     out = []
@@ -49,7 +51,7 @@ def main():
             parent = code[:-1]
         sector = code if digits == 2 else sectors[code[:2]]
         d = desc.get(code, "")
-        assert d, f"no description for {code}"
+        assert d or digits == 4, f"no description for {code}"
         out.append([code, title, digits if "-" not in code else 2, LEVELS[digits], parent, sector, "yes" if trilateral else "no", d])
     codes = [r[0] for r in out]
     assert len(codes) == len(set(codes)) == 2125, len(codes)

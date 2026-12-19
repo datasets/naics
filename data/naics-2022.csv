@@ -69,7 +69,7 @@ Rye farming
 
 
 Cross-References. Establishments primarily engaged in--"
-1112,Vegetable and Melon Farming,4,Industry group,111,11,yes,NULL
+1112,Vegetable and Melon Farming,4,Industry group,111,11,yes,
 11121,Vegetable and Melon Farming,5,NAICS industry,1112,11,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) growing vegetable and/or melon crops; (2) producing vegetable and/or melon seeds; and (3) growing vegetable and/or melon bedding plants.  The crops included in this industry have an annual growth cycle and are grown in open fields.  Climate and cultural practices limit producing areas but often permit the growing of a combination of crops in a year.
 
 Cross-References. Establishments primarily engaged in--"
@@ -261,7 +261,7 @@ Cross-References. Establishments primarily engaged in--"
 112130,Dual-Purpose Cattle Ranching and Farming,6,National industry,11213,11,no,"This industry comprises establishments primarily engaged in raising cattle for both milking and meat production.
 
 Cross-References. Establishments primarily engaged in--"
-1122,Hog and Pig Farming,4,Industry group,112,11,yes,NULL
+1122,Hog and Pig Farming,4,Industry group,112,11,yes,
 11221,Hog and Pig Farming,5,NAICS industry,1122,11,yes,See industry description for 112210.
 112210,Hog and Pig Farming,6,National industry,11221,11,no,"This industry comprises establishments primarily engaged in raising hogs and pigs.  These establishments may include farming activities, such as breeding, farrowing, and the raising of weanling pigs, feeder pigs, or market size hogs.
 
@@ -300,7 +300,7 @@ Cross-References. Establishments primarily engaged in--"
 Cross-References."
 11242,Goat Farming,5,NAICS industry,1124,11,yes,See industry description for 112420.
 112420,Goat Farming,6,National industry,11242,11,no,This industry comprises establishments primarily engaged in raising goats.
-1125,Aquaculture,4,Industry group,112,11,yes,NULL
+1125,Aquaculture,4,Industry group,112,11,yes,
 11251,Aquaculture,5,NAICS industry,1125,11,yes,"This industry comprises establishments primarily engaged in the farm raising and production of aquatic animals or plants in controlled or selected aquatic environments.  These establishments use some form of intervention in the rearing process to enhance production, such as holding in captivity, regular stocking, feeding, and protecting from predators, pests, and disease.
 
 Cross-References."
@@ -342,17 +342,17 @@ Cross-References. Establishments primarily engaged in--"
 113,Forestry and Logging,3,Subsector,11,11,yes,"Industries in the Forestry and Logging subsector grow and harvest timber on a long production cycle (i.e., of 10 years or more).  Long production cycles use different production processes than short production cycles, which require more horticultural interventions prior to harvest, resulting in processes more similar to those found in the Crop Production subsector.  Consequently, Christmas tree production and other production involving production cycles of less than 10 years, are classified in the Crop Production subsector.
 
 Industries in this subsector specialize in different stages of the production cycle.  Reforestation requires production of seedlings in specialized nurseries.  Timber production requires natural forest or suitable areas of land that are available for a long duration.  The maturation time for timber depends upon the species of tree, the climatic conditions of the region, and the intended purpose of the timber.  The harvesting of timber (except when done on an extremely small scale) requires specialized machinery unique to the industry.  Establishments gathering forest products, such as gums, barks, balsam needles, rhizomes, fibers, Spanish moss, and ginseng and truffles, are also included in this subsector."
-1131,Timber Tract Operations,4,Industry group,113,11,yes,NULL
+1131,Timber Tract Operations,4,Industry group,113,11,yes,
 11311,Timber Tract Operations,5,NAICS industry,1131,11,yes,See industry description for 113110.
 113110,Timber Tract Operations,6,National industry,11311,11,no,"This industry comprises establishments primarily engaged in the operation of timber tracts for the purpose of selling standing timber.
 
 Cross-References. Establishments primarily engaged in--"
-1132,Forest Nurseries and Gathering of Forest Products,4,Industry group,113,11,yes,NULL
+1132,Forest Nurseries and Gathering of Forest Products,4,Industry group,113,11,yes,
 11321,Forest Nurseries and Gathering of Forest Products,5,NAICS industry,1132,11,yes,See industry description for 113210.
 113210,Forest Nurseries and Gathering of Forest Products,6,National industry,11321,11,no,"This industry comprises establishments primarily engaged in (1) growing trees for reforestation and/or (2) gathering forest products, such as gums, barks, balsam needles, rhizomes, fibers, Spanish moss, ginseng, and truffles.
 
 Cross-References. Establishments primarily engaged in--"
-1133,Logging,4,Industry group,113,11,yes,NULL
+1133,Logging,4,Industry group,113,11,yes,
 11331,Logging,5,NAICS industry,1133,11,yes,See industry description for 113310.
 113310,Logging,6,National industry,11331,11,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) cutting timber; (2) cutting and transporting timber; and (3) producing wood chips in the field.
 
@@ -360,7 +360,7 @@ Cross-References. Establishments primarily engaged in--"
 114,"Fishing, Hunting and Trapping",3,Subsector,11,11,yes,"Industries in the Fishing, Hunting and Trapping subsector harvest fish and other wild animals from their natural habitats and are dependent upon a continued supply of the natural resource.  The harvesting of fish is the predominant economic activity of this subsector and it usually requires specialized vessels that, by the nature of their size, configuration and equipment, are not suitable for any other type of production, such as transportation. 
 
 Hunting and trapping activities utilize a wide variety of production processes and are classified in the same subsector as fishing because the availability of resources and the constraints imposed, such as conservation requirements and proper habitat maintenance, are similar."
-1141,Fishing,4,Industry group,114,11,yes,NULL
+1141,Fishing,4,Industry group,114,11,yes,
 11411,Fishing,5,NAICS industry,1141,11,yes,"This industry comprises establishments primarily engaged in the commercial catching or taking of finfish, shellfish, or miscellaneous marine products from a natural habitat, such as the catching of bluefish, eels, salmon, tuna, clams, crabs, lobsters, mussels, oysters, shrimp, frogs, sea urchins, and turtles.
 
 Cross-References. Establishments primarily engaged in--"
@@ -373,13 +373,13 @@ Cross-References."
 114119,Other Marine Fishing,6,National industry,11411,11,no,"This U.S. industry comprises establishments primarily engaged in the commercial catching or taking of marine animals (except finfish and shellfish).
 
 Cross-References. Establishments primarily engaged in--"
-1142,Hunting and Trapping,4,Industry group,114,11,yes,NULL
+1142,Hunting and Trapping,4,Industry group,114,11,yes,
 11421,Hunting and Trapping,5,NAICS industry,1142,11,yes,See industry description for 114210.
 114210,Hunting and Trapping,6,National industry,11421,11,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) commercial hunting and trapping; (2) operating commercial game preserves, such as game retreats; and (3) operating hunting preserves.
 
 Cross-References. Establishments primarily engaged in--"
 115,Support Activities for Agriculture and Forestry,3,Subsector,11,11,yes,"Industries in the Support Activities for Agriculture and Forestry subsector provide support services that are an essential part of agricultural and forestry production.  These support activities may be performed by the agriculture or forestry producing establishment or conducted independently as an alternative source of inputs required for the production process for a given crop, animal, or forestry industry.  Establishments that primarily perform these activities independent of the agriculture or forestry producing establishment are in this subsector."
-1151,Support Activities for Crop Production,4,Industry group,115,11,yes,NULL
+1151,Support Activities for Crop Production,4,Industry group,115,11,yes,
 11511,Support Activities for Crop Production,5,NAICS industry,1151,11,yes,"This industry comprises establishments primarily engaged in providing support activities for growing crops.
 
 Illustrative Examples:
@@ -409,12 +409,12 @@ Cross-References. Establishments primarily engaged in--"
 115116,Farm Management Services,6,National industry,11511,11,no,"This U.S. industry comprises establishments primarily engaged in providing farm management services on a contract or fee basis usually to citrus groves, orchards, or vineyards.  These establishments always provide management and may arrange or contract for the partial or the complete operations of the farm establishment(s) they manage.  Operational activities may include cultivating, harvesting, and/or other specialized agricultural support activities.
 
 Cross-References."
-1152,Support Activities for Animal Production,4,Industry group,115,11,yes,NULL
+1152,Support Activities for Animal Production,4,Industry group,115,11,yes,
 11521,Support Activities for Animal Production,5,NAICS industry,1152,11,yes,See industry description for 115210.
 115210,Support Activities for Animal Production,6,National industry,11521,11,no,"This industry comprises establishments primarily engaged in performing support activities related to raising livestock (e.g., cattle, goats, hogs, horses, poultry, sheep).  These establishments may perform one or more of the following: (1) breeding services for animals, including companion animals (e.g., cats, dogs, pet birds); (2) pedigree record services; (3) boarding horses; (4) dairy herd improvement activities; (5) livestock spraying; and (6) sheep dipping and shearing.
 
 Cross-References."
-1153,Support Activities for Forestry,4,Industry group,115,11,yes,NULL
+1153,Support Activities for Forestry,4,Industry group,115,11,yes,
 11531,Support Activities for Forestry,5,NAICS industry,1153,11,yes,See industry description for 115310.
 115310,Support Activities for Forestry,6,National industry,11531,11,no,"This industry comprises establishments primarily engaged in performing particular support activities related to timber production, wood technology, forestry economics and marketing, and forest protection.  These establishments may provide support activities for forestry, such as estimating timber, forest firefighting, forest pest control, treating burned forests from the air for reforestation or on an emergency basis, and consulting on wood attributes and reforestation.
 
@@ -431,7 +431,7 @@ Mining, beneficiating, and manufacturing activities often occur in a single loca
 211,Oil and Gas Extraction,3,Subsector,21,21,yes,"Industries in the Oil and Gas Extraction subsector operate and/or develop oil and gas field properties.  Operation and development activities include exploration for crude petroleum and natural gas; drilling, completing, and equipping wells; operating separators, emulsion breakers, desilting equipment, and field gathering lines for crude petroleum and natural gas; and all other activities in the preparation of oil and gas up to the point of shipment from the producing property.  This subsector includes the production of crude petroleum, the mining and extraction of oil from oil shale and oil sands, the production of natural gas, sulfur recovery from natural gas, and recovery of hydrocarbon liquids.
 
 Establishments in this subsector include those that operate oil and gas wells on their own account or for others on a contract or fee basis.  Establishments primarily engaged in providing support services, on a contract or fee basis, required for the drilling or operation of oil and gas wells (except geophysical surveying and mapping, mine site preparation, construction of oil/gas pipelines, and transportation activities) are classified in Subsector 213, Support Activities for Mining."
-2111,Oil and Gas Extraction,4,Industry group,211,21,yes,NULL
+2111,Oil and Gas Extraction,4,Industry group,211,21,yes,
 21112,Crude Petroleum Extraction,5,NAICS industry,2111,21,no,See industry description for 211120.
 211120,Crude Petroleum Extraction,6,National industry,21112,21,no,"This industry comprises establishments primarily engaged in (1) the exploration, development, and/or the production of petroleum from wells in which the hydrocarbons will initially flow or can be produced using normal or enhanced drilling and extraction techniques or (2) the production of crude petroleum from surface shales or tar sands or from reservoirs in which the hydrocarbons are semisolids.  Establishments in this industry operate oil wells on their own account or for others on a contract or fee basis.
 
@@ -445,7 +445,7 @@ Cross-References. Establishments primarily engaged in--"
 Beneficiation is the process whereby the extracted material is reduced to particles which can be separated into mineral and waste, the former suitable for further processing or direct use.  The operations that take place in beneficiation are primarily mechanical, such as grinding, washing, magnetic separation, centrifugal separation, and so on. In contrast, manufacturing operations primarily use chemical and electrochemical processes, such as electrolysis, distillation, and so on.  However, some treatments, such as heat treatments, take place in both stages: the beneficiation and the manufacturing (i.e., smelting/refining) stages.  The range of preparation activities varies by mineral and the purity of any given ore deposit.  While some minerals, such as petroleum and natural gas, require little or no preparation, others are washed and screened, while yet others, such as gold and silver, can be transformed into bullion before leaving the mine site.
 
 Establishments in the Mining (except Oil and Gas) subsector include those that have complete responsibility for operating mines and quarries (except oil and gas wells) and those that operate mines and quarries (except oil and gas wells) for others on a contract or fee basis.  Establishments primarily engaged in providing support services, on a contract or fee basis (except geophysical surveying and mapping, mine site preparation, construction, and transportation activities), required for the mining and quarrying of minerals are classified in Subsector 213, Support Activities for Mining."
-2121,Coal Mining,4,Industry group,212,21,yes,NULL
+2121,Coal Mining,4,Industry group,212,21,yes,
 21211,Coal Mining,5,NAICS industry,2121,21,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) mining bituminous coal, anthracite coal, and lignite by underground mining, auger mining, strip mining, culm bank mining, and other surface mining; (2) developing coal mine sites; and (3) beneficiating (i.e., preparing) coal (e.g., cleaning, washing, screening, and sizing).
 
 Cross-References. Establishments primarily engaged in--"
@@ -550,7 +550,7 @@ Cross-References. Establishments primarily engaged in--"
 The activities performed on a contract or fee basis by establishments in the Support Activities for Mining subsector are also often performed in-house by mining operators.  These activities include taking core samples, making geological observations at prospective sites, excavating slush pits and cellars, and such oil and gas operations as spudding in, drilling in, redrilling, directional drilling, and well surveying; running, cutting, and pulling casings, tubes, and rods; cementing and shooting wells; perforating well casings; acidizing and chemically treating wells; cleaning out, bailing, and swabbing wells; and operating oil and gas field gathering lines.
 
 Establishments primarily engaged in providing site preparation and related construction activities on a contract or fee basis are classified in Sector 23, Construction.  Establishments primarily engaged in providing transportation activities in support of mining, quarrying, or oil and gas extraction are classified in Sector 48-49, Transportation and Warehousing, based on the primary activity."
-2131,Support Activities for Mining,4,Industry group,213,21,yes,NULL
+2131,Support Activities for Mining,4,Industry group,213,21,yes,
 21311,Support Activities for Mining,5,NAICS industry,2131,21,yes,"This industry comprises establishments primarily engaged in providing support services, on a contract or fee basis (except geophysical surveying and mapping, mine site preparation, construction, and transportation activities), required for the mining and quarrying of minerals and for the extraction of oil and gas.  Drilling, taking core samples, and making geological observations at prospective sites for minerals, on a contract or fee basis, are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
@@ -602,7 +602,7 @@ Cross-References. Establishments primarily engaged in--"
 221122,Electric Power Distribution,6,National industry,22112,22,no,"This U.S. industry comprises electric power establishments primarily engaged in either (1) operating electric power distribution systems (i.e., consisting of lines, poles, meters, and wiring) or (2) operating as electric power brokers or agents that arrange the sale of electricity via power distribution systems operated by others.
 
 Cross-References. Establishments primarily engaged in--"
-2212,Natural Gas Distribution,4,Industry group,221,22,yes,NULL
+2212,Natural Gas Distribution,4,Industry group,221,22,yes,
 22121,Natural Gas Distribution,5,NAICS industry,2212,22,yes,See industry description for 221210.
 221210,Natural Gas Distribution,6,National industry,22121,22,no,"This industry comprises: (1) establishments primarily engaged in operating gas distribution systems (e.g., mains, meters); (2) establishments known as gas marketers that buy gas from the well and sell it to a distribution system; (3) establishments known as gas brokers or agents that arrange the sale of gas over gas distribution systems operated by others; and (4) establishments primarily engaged in transmitting and distributing gas to final consumers.
 
@@ -640,7 +640,7 @@ Force account construction is construction work performed by an enterprise prima
 236,Construction of Buildings,3,Subsector,23,23,yes,"The Construction of Buildings subsector comprises establishments primarily responsible for the construction of buildings.  The work performed may include new work, additions, alterations, or maintenance and repairs.  The on-site assembly of precut, panelized, and prefabricated buildings and construction of temporary buildings are included in this subsector.  Part or all of the production work for which the establishments in this subsector have responsibility may be subcontracted to other construction establishments--usually specialty trade contractors.
 
 Establishments in this subsector are classified based on the types of buildings they construct.  This classification reflects variations in the requirements of the underlying production processes."
-2361,Residential Building Construction,4,Industry group,236,23,yes,NULL
+2361,Residential Building Construction,4,Industry group,236,23,yes,
 23611,Residential Building Construction,5,NAICS industry,2361,23,yes,"This industry comprises establishments primarily responsible for the construction or remodeling and renovation of single-family and multifamily residential buildings.  Included in this industry are residential housing general contractors (i.e., new construction, remodeling, or renovating existing residential structures), for-sale builders and remodelers of residential structures, residential project construction management firms, and residential design-build firms.
 
 Cross-References. Establishments primarily engaged in--"
@@ -770,12 +770,12 @@ Underground cable (e.g., fiber optic, electricity, telephone, cable television) 
 
 
 Cross-References. Establishments primarily engaged in--"
-2372,Land Subdivision,4,Industry group,237,23,yes,NULL
+2372,Land Subdivision,4,Industry group,237,23,yes,
 23721,Land Subdivision,5,NAICS industry,2372,23,yes,See industry description for 237210.
 237210,Land Subdivision,6,National industry,23721,23,no,"This industry comprises establishments primarily engaged in servicing land and subdividing real property into lots, for subsequent sale to builders.  Servicing of land may include excavation work for the installation of roads and utility lines.  The extent of work may vary from project to project.  Land subdivision precedes building activity and the subsequent building is often residential, but may also be commercial tracts and industrial parks.  These establishments may do all the work themselves or subcontract the work to others.  Establishments that perform only the legal subdivision of land are not included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
-2373,"Highway, Street, and Bridge Construction",4,Industry group,237,23,yes,NULL
+2373,"Highway, Street, and Bridge Construction",4,Industry group,237,23,yes,
 23731,"Highway, Street, and Bridge Construction",5,NAICS industry,2373,23,yes,See industry description for 237310.
 237310,"Highway, Street, and Bridge Construction",6,National industry,23731,23,no,"This industry comprises establishments primarily engaged in the construction of highways (including elevated), streets, roads, airport runways, public sidewalks, or bridges.  The work performed may include new work, reconstruction, rehabilitation, and repairs.  Specialty trade contractors are included in this industry if they are engaged in activities primarily related to highway, street, and bridge construction (e.g., installing guardrails on highways).
 
@@ -794,7 +794,7 @@ Sign erection, highway, road, street, or bridge
 
 
 Cross-References. Establishments primarily engaged in--"
-2379,Other Heavy and Civil Engineering Construction,4,Industry group,237,23,yes,NULL
+2379,Other Heavy and Civil Engineering Construction,4,Industry group,237,23,yes,
 23799,Other Heavy and Civil Engineering Construction,5,NAICS industry,2379,23,yes,See industry description for 237990.
 237990,Other Heavy and Civil Engineering Construction,6,National industry,23799,23,no,"This industry comprises establishments primarily engaged in heavy and civil engineering construction projects (excluding highway, street, bridge, and distribution line construction).  The work performed may include new work, reconstruction, rehabilitation, and repairs.  Specialty trade contractors are included in this industry if they are engaged in activities primarily related to heavy and civil engineering construction projects (excluding highway, street, bridge, distribution line, oil and gas structure, and utilities building and structure construction).  Construction projects involving water resources (e.g., dredging and land drainage), development of marine facilities, and projects involving open space improvement (e.g., parks and trails) are included in this industry.
 
@@ -1178,7 +1178,7 @@ Conversely, there are activities that are sometimes considered manufacturing, bu
 The food products manufactured in these establishments are typically sold to wholesalers or retailers for distribution to consumers, but establishments primarily engaged in retailing bakery and candy products made on the premises not for immediate consumption are included.
 
 Establishments primarily engaged in manufacturing beverages are classified in Subsector 312, Beverage and Tobacco Product Manufacturing."
-3111,Animal Food Manufacturing,4,Industry group,311,31-33,yes,NULL
+3111,Animal Food Manufacturing,4,Industry group,311,31-33,yes,
 31111,Animal Food Manufacturing,5,NAICS industry,3111,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing food and feed for animals from ingredients, such as grains, oilseed mill products, and meat products.
 
 Cross-References. Establishments primarily engaged in--"
@@ -1282,7 +1282,7 @@ Cross-References. Establishments primarily engaged in--"
 311520,Ice Cream and Frozen Dessert Manufacturing,6,National industry,31152,31-33,no,"This industry comprises establishments primarily engaged in manufacturing ice cream, frozen yogurts, frozen ices, sherbets, frozen tofu, and other frozen desserts (except bakery products).
 
 Cross-References. Establishments primarily engaged in--"
-3116,Animal Slaughtering and Processing,4,Industry group,311,31-33,yes,NULL
+3116,Animal Slaughtering and Processing,4,Industry group,311,31-33,yes,
 31161,Animal Slaughtering and Processing,5,NAICS industry,3116,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) slaughtering animals; (2) preparing processed meats and meat byproducts; and (3) rendering and/or refining animal fat, bones, and meat scraps.  This industry includes establishments primarily engaged in assembly cutting and packing of meats (i.e., boxed meats) from purchased carcasses.
 
 Cross-References. Establishments primarily engaged in--"
@@ -1298,7 +1298,7 @@ Cross-References. Establishments primarily engaged in--"
 311615,Poultry Processing,6,National industry,31161,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) slaughtering poultry and small game and/or (2) preparing processed poultry and small game meat and meat byproducts.
 
 Cross-References. Establishments primarily engaged in--"
-3117,Seafood Product Preparation and Packaging,4,Industry group,311,31-33,yes,NULL
+3117,Seafood Product Preparation and Packaging,4,Industry group,311,31-33,yes,
 31171,Seafood Product Preparation and Packaging,5,NAICS industry,3117,31-33,yes,See industry description for 311710.
 311710,Seafood Product Preparation and Packaging,6,National industry,31171,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) canning seafood (including soup); (2) smoking, salting, and drying seafood; (3) eviscerating fresh fish by removing heads, fins, scales, bones, and entrails; (4) shucking and packing fresh shellfish; (5) processing marine fats and oils; and (6) freezing seafood.  Establishments known as ""floating factory ships"" that are engaged in the gathering and processing of seafood into canned seafood products are included in this industry."
 3118,Bakeries and Tortilla Manufacturing,4,Industry group,311,31-33,yes,"This industry group comprises establishments primarily engaged in one of the following: (1) manufacturing fresh and frozen bread and other bakery products; (2) retailing bread and other bakery products not for immediate consumption made on the premises from flour, not from prepared dough; (3) manufacturing cookies, crackers, and dry pasta; (4) manufacturing prepared flour mixes or dough from flour ground elsewhere; or (5) manufacturing tortillas."
@@ -1431,7 +1431,7 @@ Cross-References. Establishments primarily engaged in--"
 312140,Distilleries,6,National industry,31214,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) distilling potable liquors (except brandies); (2) distilling and blending liquors; and (3) blending and mixing liquors and other ingredients.
 
 Cross-References. Establishments primarily engaged in--"
-3122,Tobacco Manufacturing,4,Industry group,312,31-33,yes,NULL
+3122,Tobacco Manufacturing,4,Industry group,312,31-33,yes,
 31223,Tobacco Manufacturing,5,NAICS industry,3122,31-33,no,See industry description for 312230.
 312230,Tobacco Manufacturing,6,National industry,31223,31-33,no,"This industry comprises establishments primarily engaged in (1) stemming and redrying tobacco and/or (2) manufacturing cigarettes or other tobacco products.
 
@@ -1453,7 +1453,7 @@ The main processes in this subsector include preparation and spinning of fiber, 
 NAICS separates the manufacturing of primary textiles and the manufacturing of textile products (except apparel) produced from purchased primary textiles, such as fabric.  The manufacturing of textile products (except apparel) from purchased fabric is classified in Subsector 314, Textile Product Mills, and apparel from purchased fabric is classified in Subsector 315, Apparel Manufacturing.
 
 Excluded from this subsector are establishments that weave or knit fabric and make garments.  These establishments are included in Subsector 315, Apparel Manufacturing."
-3131,"Fiber, Yarn, and Thread Mills",4,Industry group,313,31-33,yes,NULL
+3131,"Fiber, Yarn, and Thread Mills",4,Industry group,313,31-33,yes,
 31311,"Fiber, Yarn, and Thread Mills",5,NAICS industry,3131,31-33,yes,See industry description for 313110.
 313110,"Fiber, Yarn, and Thread Mills",6,National industry,31311,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) spinning yarn; (2) manufacturing thread of any fiber; (3) texturizing, throwing, twisting, and winding purchased yarn or manmade fibers and filaments; and (4) producing hemp yarn and further processing into rope or bags.
 
@@ -1537,7 +1537,7 @@ Weatherstripping made from purchased textiles
 
 Cross-References. Establishments primarily engaged in--"
 315,Apparel Manufacturing,3,Subsector,31-33,31-33,yes,"Industries in the Apparel Manufacturing subsector group establishments with two distinct manufacturing processes: (1) cut and sew (i.e., purchasing fabric and cutting and sewing to make a garment) and (2) the manufacture of garments in establishments that first knit fabric and then cut and sew the fabric into a garment.  The Apparel Manufacturing subsector includes a diverse range of establishments manufacturing full lines of ready-to-wear apparel and custom apparel: apparel contractors, performing cutting or sewing operations on materials owned by others; jobbers, performing entrepreneurial functions involved in apparel manufacturing; and tailors, manufacturing custom garments for individual clients.  Knitting fabric, when done alone, is classified in the Textile Mills subsector, but when knitting is combined with the production of complete garments, the activity is classified in the Apparel Manufacturing subsector."
-3151,Apparel Knitting Mills,4,Industry group,315,31-33,yes,NULL
+3151,Apparel Knitting Mills,4,Industry group,315,31-33,yes,
 31512,Apparel Knitting Mills,5,NAICS industry,3151,31-33,yes,See industry description for 315120.
 315120,Apparel Knitting Mills,6,National industry,31512,31-33,no,"This industry comprises establishments primarily engaged in knitting apparel or knitting fabric and then manufacturing apparel.  Jobbers, performing entrepreneurial functions involved in knitting apparel and accessories, are included.
 
@@ -1551,7 +1551,7 @@ Cross-References. Establishments primarily engaged in--"
 315250,Cut and Sew Apparel Manufacturing (except Contractors),6,National industry,31525,31-33,no,"This industry comprises establishments primarily engaged in manufacturing cut and sew apparel from purchased fabric.  Clothing jobbers, who perform entrepreneurial functions involved in apparel manufacture, including buying raw materials, designing and preparing samples, arranging for apparel to be made from their materials, and marketing finished apparel, are included.
 
 Cross-References. Establishments primarily engaged in--"
-3159,Apparel Accessories and Other Apparel Manufacturing,4,Industry group,315,31-33,yes,NULL
+3159,Apparel Accessories and Other Apparel Manufacturing,4,Industry group,315,31-33,yes,
 31599,Apparel Accessories and Other Apparel Manufacturing,5,NAICS industry,3159,31-33,yes,See industry description for 315990.
 315990,Apparel Accessories and Other Apparel Manufacturing,6,National industry,31599,31-33,no,"This industry comprises establishments primarily engaged in manufacturing apparel and accessories (except apparel knitting mills, cut and sew apparel contractors, and cut and sew apparel manufacturing (except contractors)).  Jobbers, who perform entrepreneurial functions involved in apparel accessories manufacture, including buying raw materials, designing and preparing samples, arranging for apparel accessories to be made from their materials, and marketing finished apparel accessories, are included.  Examples of products made by these establishments are belts, caps, gloves (except medical, safety, sporting), hats, and neckties.
 
@@ -1559,10 +1559,10 @@ Cross-References. Establishments primarily engaged in--"
 316,Leather and Allied Product Manufacturing,3,Subsector,31-33,31-33,yes,"Establishments in the Leather and Allied Product Manufacturing subsector transform hides into leather by tanning or curing and fabricating the leather into products for final consumption.  This subsector also includes the manufacture of similar products from other materials, including products (except apparel) made from ""leather substitutes,"" such as rubber, plastics, or textiles.  Rubber footwear, textile luggage, and plastics purses or wallets are examples of ""leather substitute"" products included in this subsector.  The products made from leather substitutes are included in this subsector because they are made in similar ways leather products are made (e.g., luggage).  They are made in the same establishments, so it is not practical to separate them.
 
 The inclusion of leather and hide tanning and finishing in this subsector is partly because it is a relatively small industry that has few close neighbors as a production process, partly because leather is an input to some of the other products classified in this subsector, and partly for historical reasons."
-3161,Leather and Hide Tanning and Finishing,4,Industry group,316,31-33,yes,NULL
+3161,Leather and Hide Tanning and Finishing,4,Industry group,316,31-33,yes,
 31611,Leather and Hide Tanning and Finishing,5,NAICS industry,3161,31-33,yes,See industry description for 316110.
 316110,Leather and Hide Tanning and Finishing,6,National industry,31611,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) tanning, currying, and finishing hides and skins; (2) having others process hides and skins on a contract basis; and (3) dyeing or dressing furs."
-3162,Footwear Manufacturing,4,Industry group,316,31-33,yes,NULL
+3162,Footwear Manufacturing,4,Industry group,316,31-33,yes,
 31621,Footwear Manufacturing,5,NAICS industry,3162,31-33,yes,See industry description for 316210.
 316210,Footwear Manufacturing,6,National industry,31621,31-33,no,"This industry comprises establishments primarily engaged in manufacturing footwear (except orthopedic extension footwear).
 
@@ -1577,7 +1577,7 @@ Shoes, women's (except orthopedic extension), manufacturing
 
 
 Cross-References."
-3169,Other Leather and Allied Product Manufacturing,4,Industry group,316,31-33,yes,NULL
+3169,Other Leather and Allied Product Manufacturing,4,Industry group,316,31-33,yes,
 31699,Other Leather and Allied Product Manufacturing,5,NAICS industry,3169,31-33,yes,See industry description for 316990.
 316990,Other Leather and Allied Product Manufacturing,6,National industry,31699,31-33,no,"This industry comprises establishments primarily engaged in manufacturing leather products (except footwear and apparel) from purchased leather or leather substitutes (e.g., fabric, plastics).
 
@@ -1596,7 +1596,7 @@ Welders' jackets, leggings, and sleeves, leather, manufacturing
 
 Cross-References. Establishments primarily engaged in--"
 321,Wood Product Manufacturing,3,Subsector,31-33,31-33,yes,"Establishments in the Wood Product Manufacturing subsector manufacture wood products, such as lumber, plywood, veneers, wood containers, wood flooring, wood trusses, manufactured homes (i.e., mobile homes), and prefabricated wood buildings.  The production processes of the Wood Product Manufacturing subsector include sawing, planing, shaping, laminating, and assembling wood products starting from logs that are cut into bolts, or lumber that then may be further cut, or shaped by lathes or other shaping tools.  The lumber or other transformed wood shapes may also be subsequently planed or smoothed, and assembled into finished products, such as wood containers.  The Wood Product Manufacturing subsector includes establishments that make wood products from logs and bolts that are sawed and shaped, and establishments that purchase sawed lumber and make wood products.  With the exception of sawmills and wood preservation establishments, the establishments are grouped into industries mainly based on the specific products manufactured."
-3211,Sawmills and Wood Preservation,4,Industry group,321,31-33,yes,NULL
+3211,Sawmills and Wood Preservation,4,Industry group,321,31-33,yes,
 32111,Sawmills and Wood Preservation,5,NAICS industry,3211,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) sawing dimension lumber, boards, beams, timber, poles, ties, shingles, shakes, siding, and wood chips from logs or bolts; (2) sawing round wood poles, pilings, and posts and treating them with preservatives; and (3) treating wood sawed, planed, or shaped in other establishments with creosote or other preservatives to prevent decay and to protect against fire and insects.  Sawmills may plane the rough lumber that they make with a planing machine to achieve smoothness and uniformity of size.
 
 Cross-References. Establishments primarily engaged in--"
@@ -1606,7 +1606,7 @@ Cross-References. Establishments primarily engaged in--"
 321114,Wood Preservation,6,National industry,32111,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) treating wood sawed, planed, or shaped in other establishments with creosote or other preservatives, such as alkaline copper quat, copper azole, and sodium borates, to prevent decay and to protect against fire and insects and/or (2) sawing round wood poles, pilings, and posts and treating them with preservatives.
 
 Cross-References."
-3212,"Veneer, Plywood, and Engineered Wood Product Manufacturing",4,Industry group,321,31-33,yes,NULL
+3212,"Veneer, Plywood, and Engineered Wood Product Manufacturing",4,Industry group,321,31-33,yes,
 32121,"Veneer, Plywood, and Engineered Wood Product Manufacturing",5,NAICS industry,3212,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing veneer and/or plywood; (2) manufacturing engineered wood members; and (3) manufacturing reconstituted wood products.  This industry includes manufacturing plywood from veneer made in the same establishment or from veneer made in other establishments, and manufacturing plywood faced with nonwood materials, such as plastics or metal.
 
 Illustrative Examples:
@@ -1814,7 +1814,7 @@ In contrast to many other classification systems that locate publishing of print
 This subsector includes printing on clothing because the production process for that activity is printing, not clothing manufacturing.  For instance, the printing of T-shirts is included in this subsector.  In contrast, printing on fabric (or grey goods) is not included.  This activity is part of the process of finishing the fabric and is included in Industry 31331, Textile and Fabric Finishing Mills.
 
 Excluded from this subsector are establishment primarily engaged in manufacturing bare printed circuit boards.  These establishments print, perforate, plate, screen, etch, or photoprint interconnecting pathways for electric current on laminates and are classified in Industry 33441, Semiconductor and Other Electronic Component Manufacturing.  Establishments primarily providing printing brokerage services are classified in Industry 56199, All Other Support Services."
-3231,Printing and Related Support Activities,4,Industry group,323,31-33,yes,NULL
+3231,Printing and Related Support Activities,4,Industry group,323,31-33,yes,
 32311,Printing,5,NAICS industry,3231,31-33,yes,"This industry comprises establishments primarily engaged in printing on apparel and textile products, paper, metal, glass, plastics, and other materials, except fabric (grey goods).  The printing processes employed include, but are not limited to, lithographic, gravure, screen, flexographic, digital, and letterpress.  Establishments in this industry do not manufacture the stock that they print, but may perform postprinting activities, such as folding, cutting, or laminating the materials they print, and mailing.
 
 Cross-References. Establishments primarily engaged in--"
@@ -1834,7 +1834,7 @@ Cross-References. Establishments primarily engaged in--"
 324,Petroleum and Coal Products Manufacturing,3,Subsector,31-33,31-33,yes,"The Petroleum and Coal Products Manufacturing subsector is based on the transformation of crude petroleum and coal into usable products.  The dominant process is petroleum refining that involves the separation of crude petroleum into component products through such techniques as cracking and distillation.
 
 In addition, this subsector includes establishments that primarily further process refined petroleum and coal products and produce products, such as asphalt coatings and petroleum lubricating oils.  However, establishments that manufacture petrochemicals from refined petroleum are classified in Industry 32511, Petrochemical Manufacturing."
-3241,Petroleum and Coal Products Manufacturing,4,Industry group,324,31-33,yes,NULL
+3241,Petroleum and Coal Products Manufacturing,4,Industry group,324,31-33,yes,
 32411,Petroleum Refineries,5,NAICS industry,3241,31-33,yes,See industry description for 324110.
 324110,Petroleum Refineries,6,National industry,32411,31-33,no,"This industry comprises establishments primarily engaged in refining crude petroleum into refined petroleum.  Petroleum refining involves one or more of the following activities: (1) fractionation; (2) straight distillation of crude oil; and (3) cracking.
 
@@ -1985,7 +1985,7 @@ Cross-References. Establishments primarily engaged in--"
 325320,Pesticide and Other Agricultural Chemical Manufacturing,6,National industry,32532,31-33,no,"This industry comprises establishments primarily engaged in the formulation and preparation of agricultural and household pest control chemicals (except fertilizers).
 
 Cross-References. Establishments primarily engaged in--"
-3254,Pharmaceutical and Medicine Manufacturing,4,Industry group,325,31-33,yes,NULL
+3254,Pharmaceutical and Medicine Manufacturing,4,Industry group,325,31-33,yes,
 32541,Pharmaceutical and Medicine Manufacturing,5,NAICS industry,3254,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing biological and medicinal products; (2) processing (i.e., grading, grinding, and milling) botanical drugs and herbs; (3) isolating active medicinal principals from botanical drugs and herbs; and (4) manufacturing pharmaceutical products intended for internal and external consumption in such forms as ampoules, tablets, capsules, vials, ointments, powders, solutions, and suspensions."
 325411,Medicinal and Botanical Manufacturing,6,National industry,32541,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) manufacturing uncompounded medicinal chemicals and their derivatives (i.e., generally for use by pharmaceutical preparation manufacturers) and/or (2) grading, grinding, and milling uncompounded botanicals.
 
@@ -2237,7 +2237,7 @@ Cross-References. Establishments primarily engaged in--"
 327120,Clay Building Material and Refractories Manufacturing,6,National industry,32712,31-33,no,"This industry comprises establishments primarily engaged in shaping, molding, baking, burning, or hardening clay refractories, nonclay refractories, ceramic tile, structural clay tile, brick, and other structural clay building materials.  A refractory is a material that will retain its shape and chemical identity when subjected to high temperatures and is used in applications that require extreme resistance to heat, such as furnace linings.
 
 Cross-References. Establishments primarily engaged in--"
-3272,Glass and Glass Product Manufacturing,4,Industry group,327,31-33,yes,NULL
+3272,Glass and Glass Product Manufacturing,4,Industry group,327,31-33,yes,
 32721,Glass and Glass Product Manufacturing,5,NAICS industry,3272,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing glass and/or glass products.  Establishments in this industry may manufacture glass and/or glass products by melting silica sand or cullet, or from purchased glass.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2322,7 +2322,7 @@ Cross-References. Establishments primarily engaged in--"
 Primary manufacturing of ferrous and nonferrous metals begins with ore or concentrate as the primary input.  Establishments manufacturing primary metals from ore and/or concentrate remain classified in the primary smelting, primary refining, or iron and steel mill industries regardless of the form of their output.  Establishments primarily engaged in secondary smelting and/or secondary refining recover ferrous and nonferrous metals from scrap and/or dross.  The output of the secondary smelting and/or secondary refining industries is limited to shapes such as ingot or billet that will be further processed.  Recovery of metals from scrap often occurs in establishments that are primarily engaged in activities, such as rolling, drawing, extruding, or similar processes.
 
 Excluded from the Primary Metal Manufacturing subsector are establishments primarily engaged in manufacturing ferrous and nonferrous forgings (except ferrous forgings made in steel mills) and stampings.  Although forging, stamping, and casting are all methods used to make metal shapes, forging and stamping do not use molten metals and are included in Subsector 332, Fabricated Metal Product Manufacturing.  Establishments primarily engaged in operating coke ovens are classified in Industry 32419, Other Petroleum and Coal Products Manufacturing."
-3311,Iron and Steel Mills and Ferroalloy Manufacturing,4,Industry group,331,31-33,yes,NULL
+3311,Iron and Steel Mills and Ferroalloy Manufacturing,4,Industry group,331,31-33,yes,
 33111,Iron and Steel Mills and Ferroalloy Manufacturing,5,NAICS industry,3311,31-33,yes,See industry description for 331110.
 331110,Iron and Steel Mills and Ferroalloy Manufacturing,6,National industry,33111,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) direct reduction of iron ore; (2) manufacturing pig iron in molten or solid form; (3) converting pig iron into steel; (4) making steel; (5) making steel and manufacturing shapes (e.g., bar, plate, rod, sheet, strip, wire); (6) making steel and forming pipe and tube; and (7) manufacturing electrometallurgical ferroalloys. Ferroalloys add critical elements, such as silicon and manganese for carbon steel and chromium, vanadium, tungsten, titanium, and molybdenum for low- and high-alloy metals.  Ferroalloys include iron-rich alloys and more pure forms of elements added during the steel manufacturing process that alter or improve the characteristics of the metal.
 
@@ -2341,7 +2341,7 @@ Cross-References. Establishments primarily engaged in--"
 331222,Steel Wire Drawing,6,National industry,33122,31-33,no,"This U.S. industry comprises establishments primarily engaged in drawing wire from purchased steel.
 
 Cross-References. Establishments primarily engaged in--"
-3313,Alumina and Aluminum Production and Processing,4,Industry group,331,31-33,yes,NULL
+3313,Alumina and Aluminum Production and Processing,4,Industry group,331,31-33,yes,
 33131,Alumina and Aluminum Production and Processing,5,NAICS industry,3313,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) refining alumina; (2) making (i.e., the primary production) aluminum from alumina; (3) recovering aluminum from scrap or dross; (4) alloying purchased aluminum; and (5) manufacturing aluminum primary forms (e.g., bar, foil, pipe, plate, rod, sheet, tube, wire).
 
 Cross-References. Establishments primarily engaged in--"
@@ -2419,7 +2419,7 @@ The NAICS structure for this subsector distinguishes the forging and stamping pr
 The manufacturing performed in the Fabricated Metal Product Manufacturing subsector begins with manufactured metal shapes.  The establishments in this subsector further fabricate the purchased metal shapes into a product.  For instance, the Spring and Wire Product Manufacturing industry starts with wire and fabricates such items.
 
 Within the Manufacturing sector there are other establishments that make the same products made by this subsector; only these establishments begin production further back in the production process.  These establishments have a more integrated operation.  For instance, one establishment may manufacture steel, draw it into wire, and make wire products in the same establishment.  Such operations are classified in the Primary Metal Manufacturing subsector."
-3321,Forging and Stamping,4,Industry group,332,31-33,yes,NULL
+3321,Forging and Stamping,4,Industry group,332,31-33,yes,
 33211,Forging and Stamping,5,NAICS industry,3321,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing forgings from purchased metals; (2) manufacturing metal custom roll forming products; (3) manufacturing metal stamped and spun products (except automotive, cans, coins); and (4) manufacturing powder metallurgy products.  Establishments making metal forgings, metal stampings, and metal spun products and further manufacturing (e.g., machining, assembling) a specific manufactured product are classified in the industry of the finished product.  Metal forging, metal stamping, and metal spun products establishments may perform surface finishing operations, such as cleaning and deburring, on the products they manufacture.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2436,7 +2436,7 @@ Cross-References."
 332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive)",6,National industry,33211,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) stamping metal crowns and closures, such as bottle caps and home canning lids and rings, and/or (2) manufacturing other unfinished metal stampings and spinning unfinished metal products (except automotive, cans, and coins).  Establishments making metal stampings and metal spun products and further manufacturing (e.g., machining, assembling) a specific product are classified in the industry of the finished product.  Metal stamping and metal spun products establishments may perform surface finishing operations, such as cleaning and deburring, on the products they manufacture.
 
 Cross-References. Establishments primarily engaged in--"
-3322,Cutlery and Handtool Manufacturing,4,Industry group,332,31-33,yes,NULL
+3322,Cutlery and Handtool Manufacturing,4,Industry group,332,31-33,yes,
 33221,Cutlery and Handtool Manufacturing,5,NAICS industry,3322,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing metal kitchen cookware (except by casting (e.g., cast iron skillets) or stamped without further fabrication), utensils, and/or nonprecious and precious plated metal cutlery and flatware; (2) manufacturing saw blades, all types (including those for power sawing machines); and (3) manufacturing nonpowered handtools and edge tools.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2503,12 +2503,12 @@ Vacuum bottles and jugs manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3325,Hardware Manufacturing,4,Industry group,332,31-33,yes,NULL
+3325,Hardware Manufacturing,4,Industry group,332,31-33,yes,
 33251,Hardware Manufacturing,5,NAICS industry,3325,31-33,yes,See industry description for 332510.
 332510,Hardware Manufacturing,6,National industry,33251,31-33,no,"This industry comprises establishments primarily engaged in manufacturing metal hardware, such as metal hinges, metal handles, keys, and locks (except coin- or card-operated, time locks).
 
 Cross-References. Establishments primarily engaged in--"
-3326,Spring and Wire Product Manufacturing,4,Industry group,332,31-33,yes,NULL
+3326,Spring and Wire Product Manufacturing,4,Industry group,332,31-33,yes,
 33261,Spring and Wire Product Manufacturing,5,NAICS industry,3326,31-33,yes,"This industry comprises establishments primarily engaged in (1) manufacturing steel springs by forming, such as cutting, bending, and heat winding, metal rod or strip stock and/or (2) manufacturing wire springs and fabricated wire products from wire drawn elsewhere (except watch and clock springs).
 
 Cross-References. Establishments primarily engaged in--"
@@ -2543,7 +2543,7 @@ Cross-References. Establishments primarily engaged in--"
 332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing",6,National industry,33272,31-33,no,"This U.S. industry comprises establishments primarily engaged in manufacturing metal bolts, nuts, screws, rivets, washers, and other industrial fasteners using machines, such as headers, threaders, and nut forming machines.
 
 Cross-References. Establishments primarily engaged in--"
-3328,"Coating, Engraving, Heat Treating, and Allied Activities",4,Industry group,332,31-33,yes,NULL
+3328,"Coating, Engraving, Heat Treating, and Allied Activities",4,Industry group,332,31-33,yes,
 33281,"Coating, Engraving, Heat Treating, and Allied Activities",5,NAICS industry,3328,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) heat treating metals and metal products; (2) enameling, lacquering, and varnishing metals and metal products; (3) hot dip galvanizing metals and metal products; (4) engraving, chasing, or etching metals and metal products (except jewelry; personal goods carried on or about the person, such as compacts and cigarette cases; precious metal products (except precious plated flatware and other plated ware); and printing plates); (5) powder coating metals and metal products; (6) electroplating, plating, anodizing, coloring, and finishing metals and metal products; and (7) providing other metal surfacing services for the trade.  Establishments in this industry coat, engrave, and heat treat metals and metal formed products fabricated elsewhere.  Included in this industry are establishments that perform these processes on other materials, such as plastics, in addition to metals.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2739,7 +2739,7 @@ Cross-References. Establishments primarily engaged in--"
 333132,Oil and Gas Field Machinery and Equipment Manufacturing,6,National industry,33313,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) manufacturing oil and gas field machinery and equipment, such as oil and gas field drilling machinery and equipment; oil and gas field production machinery and equipment; and oil and gas field derricks, and (2) manufacturing water well drilling machinery.
 
 Cross-References. Establishments primarily engaged in--"
-3332,Industrial Machinery Manufacturing,4,Industry group,333,31-33,yes,NULL
+3332,Industrial Machinery Manufacturing,4,Industry group,333,31-33,yes,
 33324,Industrial Machinery Manufacturing,5,NAICS industry,3332,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing industrial machinery, such as food and beverage manufacturing machinery, semiconductor manufacturing machinery, sawmill and woodworking machinery (except handheld), machinery for making paper and paper products, printing and binding machinery and equipment, textile making machinery, and machinery for making plastics and rubber products.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2772,12 +2772,12 @@ Textile making machinery manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3333,Commercial and Service Industry Machinery Manufacturing,4,Industry group,333,31-33,yes,NULL
+3333,Commercial and Service Industry Machinery Manufacturing,4,Industry group,333,31-33,yes,
 33331,Commercial and Service Industry Machinery Manufacturing,5,NAICS industry,3333,31-33,yes,See industry description for 333310.
 333310,Commercial and Service Industry Machinery Manufacturing,6,National industry,33331,31-33,no,"This industry comprises establishments primarily engaged in manufacturing commercial and service industry machinery, such as optical instruments and lenses (except ophthalmic), photographic and photocopying equipment, automatic vending machinery, commercial laundry and drycleaning machinery, office machinery, automotive maintenance equipment (except mechanics' handtools), and commercial-type cooking equipment.
 
 Cross-References. Establishments primarily engaged in--"
-3334,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing",4,Industry group,333,31-33,yes,NULL
+3334,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing",4,Industry group,333,31-33,yes,
 33341,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing",5,NAICS industry,3334,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing ventilating, heating, air-conditioning, and commercial and industrial refrigeration and freezer equipment.
 
 Illustrative Examples:
@@ -2818,7 +2818,7 @@ Soda fountain cooling and dispensing equipment manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3335,Metalworking Machinery Manufacturing,4,Industry group,333,31-33,yes,NULL
+3335,Metalworking Machinery Manufacturing,4,Industry group,333,31-33,yes,
 33351,Metalworking Machinery Manufacturing,5,NAICS industry,3335,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing metalworking machinery, such as metal cutting and metal forming machine tools; cutting tools; accessories for metalworking machinery; special dies, tools, jigs, and fixtures; industrial molds; rolling mill machinery; assembly machinery; coil handling, conversion, or straightening equipment; and wire drawing and fabricating machines.
 
 Cross-References. Establishments primarily engaged in--"
@@ -2866,7 +2866,7 @@ Wire drawing and fabricating machinery and equipment (except dies) manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3336,"Engine, Turbine, and Power Transmission Equipment Manufacturing",4,Industry group,333,31-33,yes,NULL
+3336,"Engine, Turbine, and Power Transmission Equipment Manufacturing",4,Industry group,333,31-33,yes,
 33361,"Engine, Turbine, and Power Transmission Equipment Manufacturing",5,NAICS industry,3336,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing turbines, power transmission equipment, and internal combustion engines (except automotive gasoline and aircraft).
 
 Illustrative Examples:
@@ -2989,7 +2989,7 @@ Scales and balances manufacturing
 
 Cross-References. Establishments primarily engaged in--"
 334,Computer and Electronic Product Manufacturing,3,Subsector,31-33,31-33,yes,"Industries in the Computer and Electronic Product Manufacturing subsector group establishments that manufacture computers, computer peripherals, communications equipment, and similar electronic products, and establishments that manufacture components for such products.  The Computer and Electronic Product Manufacturing industries are combined in the hierarchy of NAICS because of their economic significance to the economies of all three North American countries.  For industries in this subsector, the manufacturing processes are fundamentally different from the manufacturing processes of other machinery and equipment.  The design and use of integrated circuits and the application of highly specialized miniaturization technologies are common elements in the production technologies of the Computer and Electronic Product Manufacturing subsector."
-3341,Computer and Peripheral Equipment Manufacturing,4,Industry group,334,31-33,yes,NULL
+3341,Computer and Peripheral Equipment Manufacturing,4,Industry group,334,31-33,yes,
 33411,Computer and Peripheral Equipment Manufacturing,5,NAICS industry,3341,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing and/or assembling electronic computers, such as mainframes, personal computers, workstations, laptops, and computer servers; and computer peripheral equipment, such as storage devices, printers, monitors, and input/output devices and terminals.  Computers can be analog, digital, or hybrid.  Digital computers, the most common type, are devices that do all of the following: (1) store the processing program or programs and the data immediately necessary for the execution of the program; (2) can be freely programmed in accordance with the requirements of the user; (3) perform arithmetical computations specified by the user; and (4) execute, without human intervention, a processing program that requires the computer to modify its execution by logical decision during the processing run.  Analog computers are capable of simulating mathematical models and comprise at least analog, control, and programming elements.
 
 Cross-References. Establishments primarily engaged in--"
@@ -3037,12 +3037,12 @@ Video-based stadium displays manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3343,Audio and Video Equipment Manufacturing,4,Industry group,334,31-33,yes,NULL
+3343,Audio and Video Equipment Manufacturing,4,Industry group,334,31-33,yes,
 33431,Audio and Video Equipment Manufacturing,5,NAICS industry,3343,31-33,yes,See industry description for 334310.
 334310,Audio and Video Equipment Manufacturing,6,National industry,33431,31-33,no,"This industry comprises establishments primarily engaged in manufacturing electronic audio and video equipment for home entertainment, motor vehicles, and public address and musical instrument amplification.  Examples of products made by these establishments are digital video recorders, televisions, stereo equipment, speaker systems, household-type video cameras, jukeboxes, and amplifiers for musical instruments and public address systems.
 
 Cross-References. Establishments primarily engaged in--"
-3344,Semiconductor and Other Electronic Component Manufacturing,4,Industry group,334,31-33,yes,NULL
+3344,Semiconductor and Other Electronic Component Manufacturing,4,Industry group,334,31-33,yes,
 33441,Semiconductor and Other Electronic Component Manufacturing,5,NAICS industry,3344,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing semiconductors and other components for electronic applications.  Examples of products made by these establishments are capacitors, resistors, microprocessors, bare and loaded printed circuit boards, electron tubes, electronic connectors, and computer modems.
 
 Cross-References. Establishments primarily engaged in--"
@@ -3074,7 +3074,7 @@ Transducers (except pressure) manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",4,Industry group,334,31-33,yes,NULL
+3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",4,Industry group,334,31-33,yes,
 33451,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",5,NAICS industry,3345,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing navigational, measuring, electromedical, and control instruments.  Examples of products made by these establishments are aeronautical instruments, appliance regulators and controls (except switches), laboratory analytical instruments, navigation and guidance systems, and physical properties testing equipment.
 
 Cross-References. Establishments primarily engaged in--"
@@ -3117,13 +3117,13 @@ Watches (except smartwatches) and parts (except crystals) manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3346,Manufacturing and Reproducing Magnetic and Optical Media,4,Industry group,334,31-33,yes,NULL
+3346,Manufacturing and Reproducing Magnetic and Optical Media,4,Industry group,334,31-33,yes,
 33461,Manufacturing and Reproducing Magnetic and Optical Media,5,NAICS industry,3346,31-33,yes,See industry description for 334610.
 334610,Manufacturing and Reproducing Magnetic and Optical Media,6,National industry,33461,31-33,no,"This industry comprises establishments primarily engaged in (1) manufacturing optical and magnetic media, such as blank audio tapes, blank video tapes, and blank diskettes, and/or (2) mass duplicating (i.e., making copies) audio, video, software, and other data on magnetic, optical, and similar media.  These establishments do not generally develop software or produce audio or video content.
 
 Cross-References. Establishments primarily engaged in--"
 335,"Electrical Equipment, Appliance, and Component Manufacturing",3,Subsector,31-33,31-33,yes,"Industries in the Electrical Equipment, Appliance, and Component Manufacturing subsector manufacture products that generate, distribute, and use electrical power.  Electric Lighting Equipment Manufacturing establishments produce lighting fixtures, electric light bulbs, and parts (except glass parts and light emitting diodes (LEDs)), and other lighting equipment.  Household Appliance Manufacturing establishments make both small and major electrical appliances and parts.  Electrical Equipment Manufacturing establishments make goods, such as electric motors, generators, transformers, and switchgear apparatus.  Other Electrical Equipment and Component Manufacturing establishments make devices for storing electrical power (e.g., batteries), for transmitting electricity (e.g., insulated wire), and wiring devices (e.g., electrical outlets, fuse boxes, and light switches)."
-3351,Electric Lighting Equipment Manufacturing,4,Industry group,335,31-33,yes,NULL
+3351,Electric Lighting Equipment Manufacturing,4,Industry group,335,31-33,yes,
 33513,Electric Lighting Equipment Manufacturing,5,NAICS industry,3351,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing electric lighting fixtures (except vehicular), nonelectric lighting equipment, lamp shades (except glass and plastics), electric light bulbs, tubes, and parts (except glass blanks for electric light bulbs and light emitting diodes (LEDs)), and lighting fixture components (except current-carrying wiring devices).
 
 Cross-References. Establishments primarily engaged in--"
@@ -3180,7 +3180,7 @@ Cross-References. Establishments primarily engaged in--"
 335220,Major Household Appliance Manufacturing,6,National industry,33522,31-33,no,"This industry comprises establishments primarily engaged in manufacturing household-type cooking appliances, household-type laundry equipment, household-type refrigerators, upright and chest freezers, and other electrical and nonelectrical major household-type appliances, such as dishwashers, water heaters, and garbage disposal units.
 
 Cross-References. Establishments primarily engaged in--"
-3353,Electrical Equipment Manufacturing,4,Industry group,335,31-33,yes,NULL
+3353,Electrical Equipment Manufacturing,4,Industry group,335,31-33,yes,
 33531,Electrical Equipment Manufacturing,5,NAICS industry,3353,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing power, distribution, and specialty transformers; electric motors, generators, and motor generator sets; switchgear and switchboard apparatus; relays; and industrial controls.
 
 Cross-References. Establishments primarily engaged in--"
@@ -3307,7 +3307,7 @@ Cross-References. Establishments primarily engaged in--"
 336120,Heavy Duty Truck Manufacturing,6,National industry,33612,31-33,no,"This industry comprises establishments primarily engaged in (1) manufacturing heavy duty truck chassis and assembling complete heavy duty trucks, buses, heavy duty motor homes, and other special purpose heavy duty motor vehicles for highway use or (2) manufacturing heavy duty truck chassis only.
 
 Cross-References. Establishments primarily engaged in--"
-3362,Motor Vehicle Body and Trailer Manufacturing,4,Industry group,336,31-33,yes,NULL
+3362,Motor Vehicle Body and Trailer Manufacturing,4,Industry group,336,31-33,yes,
 33621,Motor Vehicle Body and Trailer Manufacturing,5,NAICS industry,3362,31-33,yes,"This industry comprises establishments primarily engaged in (1) manufacturing motor vehicle bodies and cabs or (2) manufacturing truck, automobile and utility trailers, truck trailer chassis, detachable trailer bodies, and detachable trailer chassis.  The products made may be sold separately or may be assembled on purchased chassis and sold as complete vehicles.  Motor homes are units where the motor and the living quarters are contained in the same integrated unit, while travel trailers are designed to be towed by a motor unit, such as an automobile or a light truck.
 
 Illustrative Examples:
@@ -3444,7 +3444,7 @@ Wheels (i.e., rims), automotive, truck, and bus, manufacturing
 
 
 Cross-References. Establishments primarily engaged in--"
-3364,Aerospace Product and Parts Manufacturing,4,Industry group,336,31-33,yes,NULL
+3364,Aerospace Product and Parts Manufacturing,4,Industry group,336,31-33,yes,
 33641,Aerospace Product and Parts Manufacturing,5,NAICS industry,3364,31-33,yes,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing complete aircraft, missiles, or space vehicles; (2) manufacturing aerospace engines, propulsion units, auxiliary equipment, or parts; (3) developing and making prototypes of aerospace products; (4) aircraft conversion (i.e., major modifications to systems); and (5) complete aircraft or propulsion systems overhaul and rebuilding (i.e., periodic restoration of aircraft to original design specifications).
 
 Cross-References."
@@ -3466,12 +3466,12 @@ Cross-References."
 336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,6,National industry,33641,31-33,no,"This U.S. industry comprises establishments primarily engaged in (1) manufacturing guided missile and space vehicle parts and auxiliary equipment (except guided missile and space vehicle propulsion units and propulsion unit parts) and/or (2) developing and making prototypes of guided missile and space vehicle parts and auxiliary equipment.
 
 Cross-References."
-3365,Railroad Rolling Stock Manufacturing,4,Industry group,336,31-33,yes,NULL
+3365,Railroad Rolling Stock Manufacturing,4,Industry group,336,31-33,yes,
 33651,Railroad Rolling Stock Manufacturing,5,NAICS industry,3365,31-33,yes,See industry description for 336510.
 336510,Railroad Rolling Stock Manufacturing,6,National industry,33651,31-33,no,"This industry comprises establishments primarily engaged in one or more of the following: (1) manufacturing and/or rebuilding locomotives, locomotive frames, and parts; (2) manufacturing railroad, street, and rapid transit cars and car equipment for operation on rails for freight and passenger service; and (3) manufacturing rail layers, ballast distributors, rail tamping equipment, and other railway track maintenance equipment.
 
 Cross-References."
-3366,Ship and Boat Building,4,Industry group,336,31-33,yes,NULL
+3366,Ship and Boat Building,4,Industry group,336,31-33,yes,
 33661,Ship and Boat Building,5,NAICS industry,3366,31-33,yes,"This industry comprises establishments primarily engaged in operating shipyards or boat yards (i.e., ship or boat manufacturing facilities).  Shipyards are fixed facilities with drydocks and fabrication equipment capable of building a ship, defined as watercraft typically suitable or intended for other than personal or recreational use.  Boats are defined as watercraft typically suitable or intended for personal use.  Activities of shipyards include the construction of ships, their repair, conversion and alteration, production of prefabricated ship and barge sections, and specialized services, such as ship scaling.
 
 Illustrative Examples:
@@ -3514,7 +3514,7 @@ Yacht building, not done in shipyards
 
 
 Cross-References. Establishments primarily engaged in--"
-3369,Other Transportation Equipment Manufacturing,4,Industry group,336,31-33,yes,NULL
+3369,Other Transportation Equipment Manufacturing,4,Industry group,336,31-33,yes,
 33699,Other Transportation Equipment Manufacturing,5,NAICS industry,3369,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing motorcycles, bicycles, metal tricycles, complete military armored vehicles, tanks, self-propelled weapons, vehicles pulled by draft animals, and other transportation equipment (except motor vehicles, boats, ships, railroad rolling stock, and aerospace products), including parts thereof.
 
 Cross-References. Establishments primarily engaged in--"
@@ -3568,7 +3568,7 @@ Cross-References. Establishments primarily engaged in--"
 337127,Institutional Furniture Manufacturing,6,National industry,33712,31-33,no,"This U.S. industry comprises establishments primarily engaged in manufacturing institutional-type furniture (e.g., library, school, theater, and church furniture).  Included in this industry are establishments primarily engaged in manufacturing general purpose hospital, laboratory, and dental furniture (e.g., tables, stools, and benches).  The furniture may be made on a stock or custom basis and may be assembled or unassembled (i.e., knockdown).
 
 Cross-References. Establishments primarily engaged in--"
-3372,Office Furniture (including Fixtures) Manufacturing,4,Industry group,337,31-33,yes,NULL
+3372,Office Furniture (including Fixtures) Manufacturing,4,Industry group,337,31-33,yes,
 33721,Office Furniture (including Fixtures) Manufacturing,5,NAICS industry,3372,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing office furniture and/or office and store fixtures.  The furniture may be made on a stock or custom basis and may be assembled or unassembled (i.e., knockdown).
 
 Cross-References. Establishments primarily engaged in--"
@@ -3596,7 +3596,7 @@ Cross-References. Establishments primarily engaged in--"
 The industries in this subsector are defined by what is made rather than how it is made.  Although individual establishments might be appropriately classified elsewhere in the NAICS structure, for historical continuity, these product-based industries were maintained.  In most cases, no one process or material predominates for an industry.
 
 Establishments in this subsector manufacture products as diverse as medical equipment and supplies, jewelry, sporting goods, toys, and office supplies."
-3391,Medical Equipment and Supplies Manufacturing,4,Industry group,339,31-33,yes,NULL
+3391,Medical Equipment and Supplies Manufacturing,4,Industry group,339,31-33,yes,
 33911,Medical Equipment and Supplies Manufacturing,5,NAICS industry,3391,31-33,yes,"This industry comprises establishments primarily engaged in manufacturing medical equipment and supplies.  Examples of products made by these establishments are surgical and medical instruments, surgical appliances and supplies, dental equipment and supplies, orthodontic goods, ophthalmic goods, dentures, and orthodontic appliances.
 
 Cross-References. Establishments primarily engaged in--"
@@ -4143,7 +4143,7 @@ Plastics foam products, disposable (except packaging, packing), merchant wholesa
 
 
 Cross-References. Establishments primarily engaged in--"
-4242,Drugs and Druggists' Sundries Merchant Wholesalers,4,Industry group,424,42,no,NULL
+4242,Drugs and Druggists' Sundries Merchant Wholesalers,4,Industry group,424,42,no,
 42421,Drugs and Druggists' Sundries Merchant Wholesalers,5,NAICS industry,4242,42,no,See industry description for 424210.
 424210,Drugs and Druggists' Sundries Merchant Wholesalers,6,National industry,42421,42,no,"This industry comprises establishments primarily engaged in the merchant wholesale distribution of biological and medical products; botanical drugs and herbs; and pharmaceutical products intended for internal and/or external consumption in such forms as ampoules, tablets, capsules, vials, ointments, powders, solutions, and suspensions.
 
@@ -4370,7 +4370,7 @@ Industrial yarns merchant wholesalers
 
 Cross-References. Establishments primarily engaged in--"
 425,Wholesale Trade Agents and Brokers,3,Subsector,42,42,no,"The Wholesale Trade Agents and Brokers subsector groups establishments that arrange for the sale of goods owned by others, generally on a fee or commission basis.  They act on behalf of the buyers and sellers of goods to facilitate wholesale trade."
-4251,Wholesale Trade Agents and Brokers,4,Industry group,425,42,no,NULL
+4251,Wholesale Trade Agents and Brokers,4,Industry group,425,42,no,
 42512,Wholesale Trade Agents and Brokers,5,NAICS industry,4251,42,no,See industry description for 425120.
 425120,Wholesale Trade Agents and Brokers,6,National industry,42512,42,no,"This industry comprises wholesale trade agents and brokers acting on behalf of buyers or sellers in the wholesale distribution of goods, including those that use the Internet or other electronic means to bring together buyers and sellers.  Agents and brokers do not take title to the goods being sold but rather receive a commission or fee for their service.  Agents and brokers for all durable and nondurable goods are included in this industry.
 
@@ -4605,7 +4605,7 @@ Water (i.e., bottled) retailers
 
 
 Cross-References. Establishments primarily engaged in--"
-4453,"Beer, Wine, and Liquor Retailers",4,Industry group,445,44-45,no,NULL
+4453,"Beer, Wine, and Liquor Retailers",4,Industry group,445,44-45,no,
 44532,"Beer, Wine, and Liquor Retailers",5,NAICS industry,4453,44-45,no,See industry description for 445320.
 445320,"Beer, Wine, and Liquor Retailers",6,National industry,44532,44-45,no,"This industry comprises establishments primarily engaged in retailing packaged alcoholic beverages, such as ale, beer, wine, and liquor.
 
@@ -4651,7 +4651,7 @@ Housewares retailers
 
 
 Cross-References. Establishments primarily engaged in--"
-4492,Electronics and Appliance Retailers,4,Industry group,449,44-45,no,NULL
+4492,Electronics and Appliance Retailers,4,Industry group,449,44-45,no,
 44921,Electronics and Appliance Retailers,5,NAICS industry,4492,44-45,no,See industry description for 449210.
 449210,Electronics and Appliance Retailers,6,National industry,44921,44-45,no,"This industry comprises establishments primarily engaged in one of the following: (1) retailing an array of new household-type appliances and consumer-type electronic products, such as televisions, computers, electronic tablets, and cameras; (2) specializing in retailing a single line of new consumer-type electronic products; (3) retailing these new products in combination with repair and support services; (4) retailing new prepackaged or downloadable computer software (without publishing); and/or (5) retailing prerecorded audio and video media, such as downloadable digital music and video files (without production or publishing), CDs, and DVDs.
 
@@ -4665,12 +4665,12 @@ Stereo and sound system retailers (except automotive)
 
 Cross-References. Establishments primarily engaged in--"
 455,General Merchandise Retailers,3,Subsector,44-45,44-45,no,"Industries in the General Merchandise Retailers subsector retail new general merchandise.  This subsector includes new and used general merchandise auction retailers and establishments generally known as department stores, warehouse clubs, superstores, or supercenters."
-4551,Department Stores,4,Industry group,455,44-45,no,NULL
+4551,Department Stores,4,Industry group,455,44-45,no,
 45511,Department Stores,5,NAICS industry,4551,44-45,no,See industry description for 455110.
 455110,Department Stores,6,National industry,45511,44-45,no,"This industry comprises establishments generally known as department stores that have separate departments for general lines of new merchandise, such as apparel, jewelry, home furnishings, and toys, with no one merchandise line predominating.  Department stores may sell perishable groceries, such as fresh fruits, vegetables, and dairy products, but such sales are insignificant.  Department stores with fixed point-of-sale locations may have separate customer checkout areas in each department, central customer checkout areas, or both.
 
 Cross-References. Establishments primarily engaged in--"
-4552,"Warehouse Clubs, Supercenters, and Other General Merchandise Retailers",4,Industry group,455,44-45,no,NULL
+4552,"Warehouse Clubs, Supercenters, and Other General Merchandise Retailers",4,Industry group,455,44-45,no,
 45521,"Warehouse Clubs, Supercenters, and Other General Merchandise Retailers",5,NAICS industry,4552,44-45,no,"This industry comprises establishments primarily engaged in retailing new general merchandise (except department stores).  These establishments retail a general line of new merchandise, such as apparel, automotive parts, dry goods, hardware, groceries, housewares, and home furnishings, with no one merchandise line predominating.  Establishments generally known as warehouse clubs, superstores, or supercenters, and retailing a general line of merchandise in combination with a significant amount and variety of perishable groceries, are included in this industry.  This industry also includes establishments primarily engaged in retailing a general line of new and used merchandise on an auction basis.
 
 Illustrative Examples:
@@ -4705,7 +4705,7 @@ Variety stores
 
 Cross-References. Establishments primarily engaged in--"
 456,Health and Personal Care Retailers,3,Subsector,44-45,44-45,no,"Industries in the Health and Personal Care Retailers subsector retail health and personal care merchandise.  Establishments in this subsector are characterized principally by the products they retail, and some health and personal care retailers have specialized staff including pharmacists, opticians, and other professionals engaged in retailing, advising customers, and/or fitting the product sold to the customer's needs."
-4561,Health and Personal Care Retailers,4,Industry group,456,44-45,no,NULL
+4561,Health and Personal Care Retailers,4,Industry group,456,44-45,no,
 45611,Pharmacies and Drug Retailers,5,NAICS industry,4561,44-45,no,See industry description for 456110.
 456110,Pharmacies and Drug Retailers,6,National industry,45611,44-45,no,"This industry comprises establishments generally known as pharmacies and drug retailers engaged in retailing prescription or nonprescription drugs and medicines.
 
@@ -4761,18 +4761,18 @@ Marine service stations
 
 
 Cross-References. Establishments primarily engaged in--"
-4572,Fuel Dealers,4,Industry group,457,44-45,no,NULL
+4572,Fuel Dealers,4,Industry group,457,44-45,no,
 45721,Fuel Dealers,5,NAICS industry,4572,44-45,no,See industry description for 457210.
 457210,Fuel Dealers,6,National industry,45721,44-45,no,"This industry comprises establishments primarily engaged in retailing heating oil, liquefied petroleum (LP) gas, and other fuels via direct selling (i.e., home delivery).
 
 Cross-References. Establishments primarily engaged in--"
 458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",3,Subsector,44-45,44-45,no,"Industries in the Clothing, Clothing Accessories, Shoe, and Jewelry Retailers subsector retail new clothing, clothing accessories, shoes, jewelry, luggage, and leather goods."
-4581,Clothing and Clothing Accessories Retailers,4,Industry group,458,44-45,no,NULL
+4581,Clothing and Clothing Accessories Retailers,4,Industry group,458,44-45,no,
 45811,Clothing and Clothing Accessories Retailers,5,NAICS industry,4581,44-45,no,See industry description for 458110.
 458110,Clothing and Clothing Accessories Retailers,6,National industry,45811,44-45,no,"This industry comprises establishments primarily engaged in retailing general or specialized lines of new clothing and clothing accessories, such as hats and caps, costume jewelry, gloves, handbags, ties, wigs, toupees, and belts.  These establishments may provide basic alterations, such as hemming, taking in or letting out seams, or lengthening or shortening sleeves.
 
 Cross-References. Establishments primarily engaged in--"
-4582,Shoe Retailers,4,Industry group,458,44-45,no,NULL
+4582,Shoe Retailers,4,Industry group,458,44-45,no,
 45821,Shoe Retailers,5,NAICS industry,4582,44-45,no,See industry description for 458210.
 458210,Shoe Retailers,6,National industry,45821,44-45,no,"This industry comprises establishments primarily engaged in retailing all types of new footwear (except hosiery and specialty sports footwear, such as golf shoes, bowling shoes, and cleated shoes).  Establishments primarily engaged in retailing new tennis shoes or sneakers are included in this industry.
 
@@ -4835,12 +4835,12 @@ Piano retailers
 
 
 Cross-References. Establishments primarily engaged in--"
-4592,Book Retailers and News Dealers,4,Industry group,459,44-45,no,NULL
+4592,Book Retailers and News Dealers,4,Industry group,459,44-45,no,
 45921,Book Retailers and News Dealers,5,NAICS industry,4592,44-45,no,See industry description for 459210.
 459210,Book Retailers and News Dealers,6,National industry,45921,44-45,no,"This industry comprises establishments primarily engaged in retailing new books, newspapers, magazines, and other periodicals (without publishing).
 
 Cross-References. Establishments primarily engaged in--"
-4593,Florists,4,Industry group,459,44-45,no,NULL
+4593,Florists,4,Industry group,459,44-45,no,
 45931,Florists,5,NAICS industry,4593,44-45,no,See industry description for 459310.
 459310,Florists,6,National industry,45931,44-45,no,"This industry comprises establishments generally known as florists primarily engaged in retailing cut flowers, floral arrangements, and potted plants grown elsewhere.  These establishments may prepare the arrangements they sell.
 
@@ -4864,7 +4864,7 @@ Fruit basket or fruit bouquet retailers
 
 
 Cross-References. Establishments primarily engaged in--"
-4595,Used Merchandise Retailers,4,Industry group,459,44-45,no,NULL
+4595,Used Merchandise Retailers,4,Industry group,459,44-45,no,
 45951,Used Merchandise Retailers,5,NAICS industry,4595,44-45,no,See industry description for 459510.
 459510,Used Merchandise Retailers,6,National industry,45951,44-45,no,"This industry comprises establishments primarily engaged in retailing used merchandise, antiques, and secondhand goods (except motor vehicles, such as automobiles, RVs, motorcycles, and boats; motor vehicle parts; tires; and mobile homes).  This industry includes establishments retailing used merchandise on an auction basis.
 
@@ -4952,7 +4952,7 @@ Excluded from this sector are establishments primarily engaged in providing trav
 481,Air Transportation,3,Subsector,48-49,48-49,yes,"Industries in the Air Transportation subsector provide air transportation of passengers and/or cargo using aircraft, such as airplanes, helicopters, and spacecraft.  The subsector distinguishes scheduled from nonscheduled air transportation.  Scheduled air carriers fly regular routes on regular schedules and operate even if flights are only partially loaded.  Nonscheduled carriers often operate during nonpeak time slots at busy airports.  These establishments have more flexibility with respect to choice of airport, hours of operation, load factors, and similar operational characteristics.  Nonscheduled carriers provide chartered air transportation of passengers, cargo, or specialty flying services.  Specialty flying services establishments use general purpose aircraft to provide a variety of specialized flying services.
 
 Scenic and sightseeing air transportation and air courier services are not included in this subsector but are included in Subsector 487, Scenic and Sightseeing Transportation, and in Subsector 492, Couriers and Messengers, respectively.  Although these activities may use aircraft, they are different from the activities included in air transportation.  Air sightseeing does not usually involve place-to-place transportation; the passenger's flight (e.g., balloon ride, aerial sightseeing) typically starts and ends at the same location.  Courier services (individual package or cargo delivery) include more than air transportation; road transportation is usually required to deliver the cargo to the intended recipient."
-4811,Scheduled Air Transportation,4,Industry group,481,48-49,yes,NULL
+4811,Scheduled Air Transportation,4,Industry group,481,48-49,yes,
 48111,Scheduled Air Transportation,5,NAICS industry,4811,48-49,yes,"This industry comprises establishments primarily engaged in providing air transportation of passengers and/or cargo over regular routes and on regular schedules.  Establishments in this industry operate flights even if partially loaded.  Establishments primarily engaged in providing scheduled air transportation of mail on a contract basis are included in this industry.
 
 Illustrative Examples:
@@ -4970,7 +4970,7 @@ Cross-References. Establishments primarily engaged in--"
 481112,Scheduled Freight Air Transportation,6,National industry,48111,48-49,no,"This U.S. industry comprises establishments primarily engaged in providing air transportation of cargo without transporting passengers over regular routes and on regular schedules.  Establishments in this industry operate flights even if partially loaded.  Establishments primarily engaged in providing scheduled air transportation of mail on a contract basis are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
-4812,Nonscheduled Air Transportation,4,Industry group,481,48-49,yes,NULL
+4812,Nonscheduled Air Transportation,4,Industry group,481,48-49,yes,
 48121,Nonscheduled Air Transportation,5,NAICS industry,4812,48-49,yes,"This industry comprises establishments primarily engaged in (1) providing air transportation of passengers and/or cargo with no regular routes and regular schedules or (2) providing specialty flying services with no regular routes and regular schedules using general purpose aircraft.  These establishments have more flexibility with respect to choice of airports, hours of operation, load factors, and similar operational characteristics.
 
 Illustrative Examples:
@@ -5000,7 +5000,7 @@ Cross-References. Establishments primarily engaged in--"
 482,Rail Transportation,3,Subsector,48-49,48-49,yes,"Industries in the Rail Transportation subsector provide rail transportation of passengers and/or cargo using railroad rolling stock.  The railroads in this subsector primarily either operate on networks, with physical facilities, labor force, and equipment spread over an extensive geographic area, or operate over a short distance on a local rail line.
 
 Scenic and sightseeing rail transportation and street railroads, commuter rail, and rapid transit are not included in this subsector but are included in Subsector 487, Scenic and Sightseeing Transportation, and Subsector 485, Transit and Ground Passenger Transportation, respectively.  Although these activities use railroad rolling stock, they are different from the activities included in rail transportation.  Sightseeing and scenic railroads do not usually involve place-to-place transportation; the passenger's trip typically starts and ends at the same location.  Commuter railroads operate in a manner more consistent with local and urban transit and are often part of integrated transit systems."
-4821,Rail Transportation,4,Industry group,482,48-49,yes,NULL
+4821,Rail Transportation,4,Industry group,482,48-49,yes,
 48211,Rail Transportation,5,NAICS industry,4821,48-49,yes,"This industry comprises establishments primarily engaged in operating railroads (except street railroads, commuter rail, urban rapid transit, and scenic and sightseeing trains).  Line-haul railroads and short-line railroads are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
@@ -5015,7 +5015,7 @@ Cross-References. Establishments primarily engaged in--"
 The subsector is composed of two industry groups: (1) one for deep sea, coastal, and Great Lakes water transportation; and (2) one for inland water transportation.  This split typically reflects the difference in equipment used.
 
 Scenic and sightseeing water transportation services are not included in this subsector but are included in Subsector 487, Scenic and Sightseeing Transportation.  Although these activities use watercraft, they are different from the activities included in water transportation.  Water sightseeing does not usually involve place-to-place transportation; the passenger's trip starts and ends at the same location."
-4831,"Deep Sea, Coastal, and Great Lakes Water Transportation",4,Industry group,483,48-49,yes,NULL
+4831,"Deep Sea, Coastal, and Great Lakes Water Transportation",4,Industry group,483,48-49,yes,
 48311,"Deep Sea, Coastal, and Great Lakes Water Transportation",5,NAICS industry,4831,48-49,yes,"This industry comprises establishments primarily engaged in providing deep sea, coastal, Great Lakes, and St. Lawrence Seaway water transportation.  Marine transportation establishments using the facilities of the St. Lawrence Seaway Authority Commission are considered to be using the Great Lakes Water Transportation System.
 
 Cross-References. Establishments primarily engaged in--"
@@ -5031,7 +5031,7 @@ Cross-References. Establishments primarily engaged in--"
 483114,Coastal and Great Lakes Passenger Transportation,6,National industry,48311,48-49,no,"This U.S. industry comprises establishments primarily engaged in providing water transportation of passengers in coastal waters, the Great Lakes System, or deep seas between ports of the United States, Puerto Rico, and United States island possessions and protectorates.  Marine transportation establishments using the facilities of the St. Lawrence Seaway Authority Commission are considered to be using the Great Lakes Water Transportation System.
 
 Cross-References. Establishments primarily engaged in--"
-4832,Inland Water Transportation,4,Industry group,483,48-49,yes,NULL
+4832,Inland Water Transportation,4,Industry group,483,48-49,yes,
 48321,Inland Water Transportation,5,NAICS industry,4832,48-49,yes,"This industry comprises establishments primarily engaged in providing inland water transportation of passengers and/or cargo on lakes, rivers, or intracoastal waterways (except on the Great Lakes System).
 
 Cross-References. Establishments primarily engaged in--"
@@ -5094,7 +5094,7 @@ Cross-References. Establishments primarily engaged in--"
 In this subsector, the principal splits identify scheduled transportation as separate from nonscheduled transportation.  The scheduled transportation industry groups are Urban Transit Systems, Interurban and Rural Bus Transportation, and School and Employee Bus Transportation.  The nonscheduled industry groups are the Charter Bus Industry and Taxi and Limousine Service.  The Other Transit and Ground Passenger Transportation industry group includes both scheduled and nonscheduled transportation.
 
 Scenic and sightseeing ground transportation services are not included in this subsector but are included in Subsector 487, Scenic and Sightseeing Transportation.  Sightseeing does not usually involve place-to-place transportation; the passenger's trip starts and ends at the same location."
-4851,Urban Transit Systems,4,Industry group,485,48-49,yes,NULL
+4851,Urban Transit Systems,4,Industry group,485,48-49,yes,
 48511,Urban Transit Systems,5,NAICS industry,4851,48-49,yes,"This industry comprises establishments primarily engaged in operating local and suburban passenger transit systems over regular routes and on regular schedules within a metropolitan area and its adjacent nonurban areas.  Such transportation systems involve the use of one or more modes of transport including light rail, commuter rail, subways, and streetcars, as well as buses and other motor vehicles.
 
 Cross-References. Establishments primarily engaged in--"
@@ -5120,7 +5120,7 @@ Subway systems (i.e., stand-alone)
 
 
 Cross-References. Establishments primarily engaged in--"
-4852,Interurban and Rural Bus Transportation,4,Industry group,485,48-49,yes,NULL
+4852,Interurban and Rural Bus Transportation,4,Industry group,485,48-49,yes,
 48521,Interurban and Rural Bus Transportation,5,NAICS industry,4852,48-49,yes,See industry description for 485210.
 485210,Interurban and Rural Bus Transportation,6,National industry,48521,48-49,no,"This industry comprises establishments primarily engaged in providing bus passenger transportation over regular routes and on regular schedules, principally outside a single metropolitan area and its adjacent nonurban areas.
 
@@ -5134,17 +5134,17 @@ Cross-References. Establishments primarily engaged in--"
 485320,Limousine Service,6,National industry,48532,48-49,no,"This industry comprises establishments primarily engaged in providing an array of specialty and luxury passenger transportation services via limousine or luxury sedan generally on a reserved basis.  These establishments do not operate over regular routes and on regular schedules.
 
 Cross-References. Establishments primarily engaged in--"
-4854,School and Employee Bus Transportation,4,Industry group,485,48-49,yes,NULL
+4854,School and Employee Bus Transportation,4,Industry group,485,48-49,yes,
 48541,School and Employee Bus Transportation,5,NAICS industry,4854,48-49,yes,See industry description for 485410.
 485410,School and Employee Bus Transportation,6,National industry,48541,48-49,no,"This industry comprises establishments primarily engaged in providing buses and other motor vehicles to transport pupils to and from school or employees to and from work.
 
 Cross-References. Establishments primarily engaged in--"
-4855,Charter Bus Industry,4,Industry group,485,48-49,yes,NULL
+4855,Charter Bus Industry,4,Industry group,485,48-49,yes,
 48551,Charter Bus Industry,5,NAICS industry,4855,48-49,yes,See industry description for 485510.
 485510,Charter Bus Industry,6,National industry,48551,48-49,no,"This industry comprises establishments primarily engaged in providing buses for charter.  These establishments provide bus services to meet customers' road transportation needs and generally do not operate over fixed routes and on regular schedules.
 
 Cross-References. Establishments primarily engaged in--"
-4859,Other Transit and Ground Passenger Transportation,4,Industry group,485,48-49,yes,NULL
+4859,Other Transit and Ground Passenger Transportation,4,Industry group,485,48-49,yes,
 48599,Other Transit and Ground Passenger Transportation,5,NAICS industry,4859,48-49,yes,"This industry comprises establishments primarily engaged in providing other transit and ground passenger transportation (except urban transit systems, interurban and rural bus transportation, taxi and ridesharing services, school and employee bus transportation, charter bus services, and limousine services (except shuttle services)).  Shuttle services (except school and employee bus) and special needs transportation services are included in this industry.  Shuttle services establishments generally travel within a metropolitan area and its adjacent nonurban areas on regular routes, on regular schedules and provide services between hotels, airports, or other destination points.  Establishments in the Special Needs Transportation industry provide passenger transportation for the disabled or elderly.  These establishments may use specially equipped vehicles to provide passenger transportation.
 
 Cross-References. Establishments primarily engaged in--"
@@ -5157,12 +5157,12 @@ Cross-References. Establishments primarily engaged in--"
 486,Pipeline Transportation,3,Subsector,48-49,48-49,yes,"Industries in the Pipeline Transportation subsector use transmission pipelines to transport products, such as crude oil, natural gas, refined petroleum products, and slurry.  Industries are identified based on the products transported (i.e., pipeline transportation of crude oil, natural gas, refined petroleum products, and other products).
 
 The Pipeline Transportation of Natural Gas industry includes the storage of natural gas because the storage is usually done by the pipeline establishment and because a pipeline is inherently a network in which all the nodes are interdependent."
-4861,Pipeline Transportation of Crude Oil,4,Industry group,486,48-49,yes,NULL
+4861,Pipeline Transportation of Crude Oil,4,Industry group,486,48-49,yes,
 48611,Pipeline Transportation of Crude Oil,5,NAICS industry,4861,48-49,yes,See industry description for 486110.
 486110,Pipeline Transportation of Crude Oil,6,National industry,48611,48-49,no,"This industry comprises establishments primarily engaged in the pipeline transportation of crude oil.
 
 Cross-References. Establishments primarily engaged in--"
-4862,Pipeline Transportation of Natural Gas,4,Industry group,486,48-49,yes,NULL
+4862,Pipeline Transportation of Natural Gas,4,Industry group,486,48-49,yes,
 48621,Pipeline Transportation of Natural Gas,5,NAICS industry,4862,48-49,yes,See industry description for 486210.
 486210,Pipeline Transportation of Natural Gas,6,National industry,48621,48-49,no,"This industry comprises establishments primarily engaged in the pipeline transportation of natural gas from processing plants to local distribution systems. This industry includes the storage of natural gas because the storage is usually done by the pipeline establishment and because a pipeline is inherently a network in which all the nodes are interdependent.
 
@@ -5179,12 +5179,12 @@ Cross-References. Establishments primarily engaged in--"
 The Scenic and Sightseeing Transportation subsector is separated into three industries based on the mode: land, water, and other.
 
 Activities that are recreational in nature and involve participation by the customer, such as white water rafting, are generally excluded from this subsector, unless they impose an impact on part of the transportation system.  Charter boat fishing, for example, is included in the Scenic and Sightseeing Transportation, Water industry."
-4871,"Scenic and Sightseeing Transportation, Land",4,Industry group,487,48-49,yes,NULL
+4871,"Scenic and Sightseeing Transportation, Land",4,Industry group,487,48-49,yes,
 48711,"Scenic and Sightseeing Transportation, Land",5,NAICS industry,4871,48-49,yes,See industry description for 487110.
 487110,"Scenic and Sightseeing Transportation, Land",6,National industry,48711,48-49,no,"This industry comprises establishments primarily engaged in providing scenic and sightseeing transportation on land, such as sightseeing buses and trolleys, steam train excursions, and horse-drawn sightseeing rides.  The services provided are usually local and involve same-day return to place of origin.
 
 Cross-References. Establishments primarily engaged in--"
-4872,"Scenic and Sightseeing Transportation, Water",4,Industry group,487,48-49,yes,NULL
+4872,"Scenic and Sightseeing Transportation, Water",4,Industry group,487,48-49,yes,
 48721,"Scenic and Sightseeing Transportation, Water",5,NAICS industry,4872,48-49,yes,See industry description for 487210.
 487210,"Scenic and Sightseeing Transportation, Water",6,National industry,48721,48-49,no,"This industry comprises establishments primarily engaged in providing scenic and sightseeing transportation on water.  The services provided are usually local and involve same-day return to place of origin.
 
@@ -5198,7 +5198,7 @@ Dinner cruises
 
 
 Cross-References. Establishments primarily engaged in--"
-4879,"Scenic and Sightseeing Transportation, Other",4,Industry group,487,48-49,yes,NULL
+4879,"Scenic and Sightseeing Transportation, Other",4,Industry group,487,48-49,yes,
 48799,"Scenic and Sightseeing Transportation, Other",5,NAICS industry,4879,48-49,yes,See industry description for 487990.
 487990,"Scenic and Sightseeing Transportation, Other",6,National industry,48799,48-49,no,"This industry comprises establishments primarily engaged in providing scenic and sightseeing transportation (except on land and water).  The services provided are usually local and involve same-day return to place of departure.
 
@@ -5238,7 +5238,7 @@ Aircraft testing services
 
 
 Cross-References. Establishments primarily engaged in--"
-4882,Support Activities for Rail Transportation,4,Industry group,488,48-49,yes,NULL
+4882,Support Activities for Rail Transportation,4,Industry group,488,48-49,yes,
 48821,Support Activities for Rail Transportation,5,NAICS industry,4882,48-49,yes,See industry description for 488210.
 488210,Support Activities for Rail Transportation,6,National industry,48821,48-49,no,"This industry comprises establishments primarily engaged in providing specialized services for railroad transportation, including servicing, routine repairing (except factory conversion, overhaul, or rebuilding of rolling stock), and maintaining rail cars; loading and unloading rail cars; and operating independent terminals.
 
@@ -5292,12 +5292,12 @@ Driving services, independent (e.g., automobile, truck delivery)
 
 
 Cross-References. Establishments primarily engaged in--"
-4885,Freight Transportation Arrangement,4,Industry group,488,48-49,yes,NULL
+4885,Freight Transportation Arrangement,4,Industry group,488,48-49,yes,
 48851,Freight Transportation Arrangement,5,NAICS industry,4885,48-49,yes,See industry description for 488510.
 488510,Freight Transportation Arrangement,6,National industry,48851,48-49,no,"This industry comprises establishments primarily engaged in arranging transportation of freight between shippers and carriers.  These establishments are usually known as freight forwarders, marine shipping agents, or customs brokers and offer a combination of services spanning transportation modes but do not directly provide shipping services.
 
 Cross-References."
-4889,Other Support Activities for Transportation,4,Industry group,488,48-49,yes,NULL
+4889,Other Support Activities for Transportation,4,Industry group,488,48-49,yes,
 48899,Other Support Activities for Transportation,5,NAICS industry,4889,48-49,yes,"This industry comprises establishments primarily engaged in providing support activities to transportation (except for air transportation; rail transportation; water transportation; road transportation; and freight transportation arrangement).
 
 Illustrative Examples:
@@ -5326,13 +5326,13 @@ Cross-References. Establishments primarily engaged in--"
 The traditional activity of the National Postal Service is described in this subsector.  Subcontractors include rural post offices on contract to the Postal Service.
 
 Bulk transportation of mail on contract to the Postal Service is not included here, because it is usually done by transportation establishments that carry other customers' cargo as well.  Establishments that provide courier and express delivery services without operating under a universal service obligation are classified in Subsector 492, Couriers and Messengers."
-4911,Postal Service,4,Industry group,491,48-49,yes,NULL
+4911,Postal Service,4,Industry group,491,48-49,yes,
 49111,Postal Service,5,NAICS industry,4911,48-49,yes,See industry description for 491110.
 491110,Postal Service,6,National industry,49111,48-49,no,"This industry comprises establishments primarily engaged in providing mail services under a universal service obligation.  Mail services include the carriage of letters, printed matter, or mailable packages, including acceptance, collection, processing, and delivery.  Due to the infrastructure requirements of providing mail service under a universal service obligation, postal service establishments often provide parcel and express delivery services in addition to the mail service.  Establishments primarily engaged in performing one or more parts of the basic mail service, such as sorting, routing and/or delivery (except bulk transportation of mail) are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
 492,Couriers and Messengers,3,Subsector,48-49,48-49,yes,"Industries in the Couriers and Messengers subsector provide intercity, local, and/or international delivery of parcels and documents (including express delivery services) without operating under a universal service obligation.  These articles may originate in the U.S. but be delivered to another country and can be described as those that may be handled by one person without using special equipment.  This allows the collection, pick-up, and delivery operations to be done with limited labor costs and minimal equipment.  Sorting and transportation activities, where necessary, are generally mechanized.  The restriction to small parcels partly distinguishes these establishments from those in the transportation industries.  The complete network of courier services establishments also distinguishes these transportation services from local messenger and delivery establishments in this subsector.  This includes the establishments that perform intercity transportation as well as establishments that, under contract to them, perform local pick-up and delivery.  Messengers, which usually deliver within a metropolitan or single urban area, may use bicycle, foot, car, small truck, or van."
-4921,Couriers and Express Delivery Services,4,Industry group,492,48-49,yes,NULL
+4921,Couriers and Express Delivery Services,4,Industry group,492,48-49,yes,
 49211,Couriers and Express Delivery Services,5,NAICS industry,4921,48-49,yes,See industry description for 492110.
 492110,Couriers and Express Delivery Services,6,National industry,49211,48-49,no,"This industry comprises establishments primarily engaged in providing air, surface, or combined mode courier and express delivery services of parcels, but not operating under a universal service obligation.  These parcels can include goods and documents, but the express delivery services are not part of the normal mail service.  These services are generally between metropolitan areas, urban centers, or international, but the establishments of this industry form a network that includes local pick-up and delivery to serve their customers' needs.
 
@@ -5344,7 +5344,7 @@ Courier services (i.e., intercity network), except establishments operating unde
 
 
 Cross-References. Establishments primarily engaged in--"
-4922,Local Messengers and Local Delivery,4,Industry group,492,48-49,yes,NULL
+4922,Local Messengers and Local Delivery,4,Industry group,492,48-49,yes,
 49221,Local Messengers and Local Delivery,5,NAICS industry,4922,48-49,yes,See industry description for 492210.
 492210,Local Messengers and Local Delivery,6,National industry,49221,48-49,no,"This industry comprises establishments primarily engaged in providing local messenger and delivery services of small items within a single metropolitan area or within an urban center.  These establishments generally provide point-to-point pick-up and delivery and do not operate as part of an intercity courier network.
 
@@ -5360,7 +5360,7 @@ Cross-References. Establishments primarily engaged in--"
 493,Warehousing and Storage,3,Subsector,48-49,48-49,yes,"Industries in the Warehousing and Storage subsector are primarily engaged in operating warehousing and storage facilities for general merchandise, refrigerated goods, and other warehouse products.  These establishments provide facilities to store goods.  They do not sell the goods they handle.  These establishments take responsibility for storing the goods and keeping them secure.  They may also provide a range of services, often referred to as logistics services, related to the distribution of goods.  Logistics services can include labeling, breaking bulk, inventory control and management, light assembly, order entry and fulfillment, packaging, pick and pack, price marking and ticketing, and transportation arrangement.  However, establishments in this industry group always provide warehousing or storage services in addition to any logistic services.  Furthermore, the warehousing or storage of goods must be more than incidental to the performance of services, such as price marking.
 
 Bonded warehousing and storage services and warehouses located in free trade zones are included in the industries of this subsector."
-4931,Warehousing and Storage,4,Industry group,493,48-49,yes,NULL
+4931,Warehousing and Storage,4,Industry group,493,48-49,yes,
 49311,General Warehousing and Storage,5,NAICS industry,4931,48-49,yes,See industry description for 493110.
 493110,General Warehousing and Storage,6,National industry,49311,48-49,no,"This industry comprises establishments primarily engaged in operating merchandise warehousing and storage facilities.  These establishments generally handle goods in containers, such as boxes, barrels, and/or drums, using equipment, such as forklifts, pallets, and racks.  They are not specialized in handling bulk products of any particular type, size, or quantity of goods or products.
 
@@ -5539,7 +5539,7 @@ Calendar publishers
 
 
 Cross-References."
-5132,Software Publishers,4,Industry group,513,51,yes,NULL
+5132,Software Publishers,4,Industry group,513,51,yes,
 51321,Software Publishers,5,NAICS industry,5132,51,yes,See industry description for 513210.
 513210,Software Publishers,6,National industry,51321,51,no,"This industry comprises establishments primarily engaged in software publishing.  Establishments in this industry carry out operations necessary for producing and distributing computer software, such as designing, providing documentation, assisting in installation, and providing support services to software purchasers.  These establishments may design, develop, and publish, or publish only.  These establishments may publish and distribute software through subscriptions and/or downloads. 
 
@@ -5556,7 +5556,7 @@ Cross-References. Establishments primarily engaged in--"
 516120,Television Broadcasting Stations,6,National industry,51612,51,no,"This industry comprises establishments primarily engaged in broadcasting images together with sound.  These establishments operate television broadcasting studios and facilities for the programming and transmission of programs to the public.  Programming may originate in their own studio, from an affiliated network, or from external sources.
 
 Cross-References. Establishments primarily engaged in--"
-5162,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",4,Industry group,516,51,yes,NULL
+5162,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",4,Industry group,516,51,yes,
 51621,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",5,NAICS industry,5162,51,yes,See industry description for 516210.
 516210,"Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers",6,National industry,51621,51,no,"This industry comprises establishments primarily providing media streaming distribution services, operating social network sites, operating media broadcasting and cable television networks, and supplying information, such as news reports, articles, pictures, and features, to the news media.  These establishments distribute textual, audio, and/or video content of general or specific interest.
 
@@ -5665,12 +5665,12 @@ Wireless phone service plan sales agents, selling on behalf of wireless telecomm
 
 
 Cross-References. Establishments primarily engaged in--"
-5174,Satellite Telecommunications,4,Industry group,517,51,yes,NULL
+5174,Satellite Telecommunications,4,Industry group,517,51,yes,
 51741,Satellite Telecommunications,5,NAICS industry,5174,51,yes,See industry description for 517410.
 517410,Satellite Telecommunications,6,National industry,51741,51,no,"This industry comprises establishments primarily engaged in providing telecommunications services to other establishments in the telecommunications and broadcasting industries by forwarding and receiving communications signals via a system of satellites or reselling satellite telecommunications.
 
 Cross-References. Establishments primarily engaged in--"
-5178,All Other Telecommunications,4,Industry group,517,51,no,NULL
+5178,All Other Telecommunications,4,Industry group,517,51,no,
 51781,All Other Telecommunications,5,NAICS industry,5178,51,no,See industry description for 517810.
 517810,All Other Telecommunications,6,National industry,51781,51,no,"This industry comprises establishments primarily engaged in providing specialized telecommunications services, such as satellite tracking, communications telemetry, and radar station operation.  This industry also includes establishments primarily engaged in providing satellite terminal stations and associated facilities connected with one or more terrestrial systems and capable of transmitting telecommunications to, and receiving telecommunications from, satellite systems.  Establishments providing Internet services or Voice over Internet protocol (VoIP) services via client-supplied telecommunications connections are also included in this industry.  Establishments in this industry do not operate as telecommunications carriers.
 
@@ -5684,7 +5684,7 @@ VoIP service providers, using client-supplied telecommunications connections
 
 Cross-References. Establishments primarily engaged in--"
 518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",3,Subsector,51,51,yes,"The Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services subsector groups establishments that provide computing infrastructure, data processing services, Web hosting services (except software publishing), and related services, including streaming support services (except streaming distribution services)."
-5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",4,Industry group,518,51,yes,NULL
+5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",4,Industry group,518,51,yes,
 51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",5,NAICS industry,5182,51,yes,See industry description for 518210.
 518210,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",6,National industry,51821,51,no,"This industry comprises establishments primarily engaged in providing computing infrastructure, data processing services, Web hosting services (except software publishing), and related services, including streaming support services (except streaming distribution services).  Data processing establishments provide complete processing and specialized reports from data supplied by clients or provide automated data processing and data entry services.
 
@@ -5703,7 +5703,7 @@ Web hosting
 
 Cross-References. Establishments primarily engaged in--"
 519,"Web Search Portals, Libraries, Archives, and Other Information Services",3,Subsector,51,51,yes,"Industries in the Web Search Portals, Libraries, Archives, and Other Information Services subsector group establishments supplying information, storing and providing access to information, searching and retrieving information, and operating Web sites that use search engines to allow for searching information on the Internet.  The main components of the subsector are libraries, archives, and Web search portals."
-5192,"Web Search Portals, Libraries, Archives, and Other Information Services",4,Industry group,519,51,yes,NULL
+5192,"Web Search Portals, Libraries, Archives, and Other Information Services",4,Industry group,519,51,yes,
 51921,Libraries and Archives,5,NAICS industry,5192,51,yes,See industry description for 519210.
 519210,Libraries and Archives,6,National industry,51921,51,no,"This industry comprises establishments primarily engaged in providing library or archive services.  These establishments are engaged in maintaining collections of documents (e.g., books, journals, newspapers, and music) and facilitating the use of such documents (recorded information regardless of its physical form and characteristics) as required to meet the informational, research, educational, or recreational needs of their user.  These establishments may also acquire, research, store, preserve, and generally make accessible to the public historical documents, photographs, maps, audio material, audiovisual material, and other archival material of historical interest.  All or portions of these collections may be accessible electronically.
 
@@ -5744,7 +5744,7 @@ Financial industries are extensive users of electronic means for facilitating th
 
 Legal entities that hold portfolios of assets on behalf of others are significant and data on them are required for a variety of purposes.  Thus, for NAICS, these funds, trusts, and other financial vehicles are the fifth subsector of the Finance and Insurance sector.  These entities earn interest, dividends, and other property income, but have little or no employment and no revenue from the sale of services.  Separate establishments and employees devoted to the management of funds are classified in Industry Group 5239, Other Financial Investment Activities."
 521,Monetary Authorities-Central Bank,3,Subsector,52,52,yes,"The Monetary Authorities-Central Bank subsector groups establishments that engage in performing central banking functions, such as issuing currency, managing the Nation's money supply and international reserves, holding deposits that represent the reserves of other banks and other central banks, and acting as a fiscal agent for the central government."
-5211,Monetary Authorities-Central Bank,4,Industry group,521,52,yes,NULL
+5211,Monetary Authorities-Central Bank,4,Industry group,521,52,yes,
 52111,Monetary Authorities-Central Bank,5,NAICS industry,5211,52,yes,See industry description for 521110.
 521110,Monetary Authorities-Central Bank,6,National industry,52111,52,no,"This industry comprises establishments primarily engaged in performing central banking functions, such as issuing currency, managing the Nation's money supply and international reserves, holding deposits that represent the reserves of other banks and other central banks, and acting as a fiscal agent for the central government.
 
@@ -5876,7 +5876,7 @@ Futures commodity contracts dealing (i.e., acting as a principal in dealing comm
 
 
 Cross-References. Establishments primarily engaged in--"
-5232,Securities and Commodity Exchanges,4,Industry group,523,52,yes,NULL
+5232,Securities and Commodity Exchanges,4,Industry group,523,52,yes,
 52321,Securities and Commodity Exchanges,5,NAICS industry,5232,52,yes,See industry description for 523210.
 523210,Securities and Commodity Exchanges,6,National industry,52321,52,no,"This industry comprises establishments primarily engaged in furnishing physical or electronic marketplaces for the purpose of facilitating the buying and selling of stocks, stock options, bonds, or commodity contracts.
 
@@ -6101,7 +6101,7 @@ Cross-References. Establishments primarily engaged in--"
 531190,Lessors of Other Real Estate Property,6,National industry,53119,53,no,"This industry comprises establishments primarily engaged in acting as lessors of real estate (except buildings), such as manufactured home (i.e., mobile home) sites, vacant lots, and grazing land.
 
 Cross-References. Establishments primarily engaged in--"
-5312,Offices of Real Estate Agents and Brokers,4,Industry group,531,53,yes,NULL
+5312,Offices of Real Estate Agents and Brokers,4,Industry group,531,53,yes,
 53121,Offices of Real Estate Agents and Brokers,5,NAICS industry,5312,53,yes,See industry description for 531210.
 531210,Offices of Real Estate Agents and Brokers,6,National industry,53121,53,no,This industry comprises establishments primarily engaged in acting as agents and/or brokers in one or more of the following: (1) selling real estate for others; (2) buying real estate for others; and (3) renting real estate for others.
 5313,Activities Related to Real Estate,4,Industry group,531,53,yes,This industry group comprises establishments primarily engaged in providing real estate services (except lessors of real estate and offices of real estate agents and brokers).  Included in this industry group are establishments primarily engaged in managing real estate for others and appraising real estate.
@@ -6203,7 +6203,7 @@ Cross-References. Establishments primarily engaged in--"
 532289,All Other Consumer Goods Rental,6,National industry,53228,53,no,"This U.S. industry comprises establishments primarily engaged in renting consumer goods and products (except consumer electronics and appliances; formal wear and costumes; prerecorded video tapes and discs for home electronic equipment; home health furniture and equipment; and recreational goods).  Included in this industry are furniture rental centers and party rental supply centers.
 
 Cross-References. Establishments primarily engaged in--"
-5323,General Rental Centers,4,Industry group,532,53,yes,NULL
+5323,General Rental Centers,4,Industry group,532,53,yes,
 53231,General Rental Centers,5,NAICS industry,5323,53,yes,See industry description for 532310.
 532310,General Rental Centers,6,National industry,53231,53,no,"This industry comprises establishments primarily engaged in renting a range of consumer, commercial, and industrial equipment.  Establishments in this industry typically operate from conveniently located facilities where they maintain inventories of goods and equipment that they rent for short periods of time.  The type of equipment that establishments in this industry provide often includes, but is not limited to: audio visual equipment, contractors' and builders' tools and equipment, home repair tools, lawn and garden equipment, moving equipment and supplies, and party and banquet equipment and supplies.
 
@@ -6231,7 +6231,7 @@ Cross-References. Establishments primarily engaged in--"
 Establishments that allow franchisees the use of the franchise name, contingent on the franchisee buying products or services from the franchisor, are classified elsewhere.
 
 Excluded from this subsector are establishments primarily engaged in leasing real property and establishments primarily engaged in leasing tangible assets, such as automobiles, computers, consumer goods, and industrial machinery and equipment.  These establishments are classified in Subsector 531, Real Estate, and Subsector 532, Rental and Leasing Services, respectively."
-5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),4,Industry group,533,53,yes,NULL
+5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),4,Industry group,533,53,yes,
 53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),5,NAICS industry,5331,53,yes,See industry description for 533110.
 533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),6,National industry,53311,53,no,"This industry comprises establishments primarily engaged in assigning rights to assets, such as patents, trademarks, brand names, and/or franchise agreements, for which a royalty payment or licensing fee is paid to the asset holder.
 
@@ -6280,7 +6280,7 @@ Process serving services
 
 
 Cross-References."
-5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",4,Industry group,541,54,yes,NULL
+5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",4,Industry group,541,54,yes,
 54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",5,NAICS industry,5412,54,yes,"This industry comprises establishments primarily engaged in providing services, such as auditing of accounting records, designing accounting systems, preparing financial statements, developing budgets, preparing tax returns, processing payrolls, bookkeeping, and billing.
 
 Illustrative Examples:
@@ -6399,7 +6399,7 @@ Textile design services
 
 
 Cross-References. Establishments primarily engaged in--"
-5415,Computer Systems Design and Related Services,4,Industry group,541,54,yes,NULL
+5415,Computer Systems Design and Related Services,4,Industry group,541,54,yes,
 54151,Computer Systems Design and Related Services,5,NAICS industry,5415,54,yes,"This industry comprises establishments primarily engaged in providing expertise in the field of information technologies through one or more of the following activities: (1) writing, modifying, testing, and supporting software to meet the needs of a particular customer; (2) planning and designing computer systems that integrate computer hardware, software, and communication technologies; (3) on-site management and operation of clients' computer systems and/or data processing facilities; and (4) other professional and technical computer related advice and services.
 
 Illustrative Examples:
@@ -6664,7 +6664,7 @@ Establishments in this sector perform essential activities that are often undert
 
 Government establishments primarily engaged in administering, overseeing, and managing governmental programs are classified in Sector 92, Public Administration.  Establishments primarily engaged in providing a range of day-to-day office administrative services for other companies or enterprises on a contract or fee basis, such as financial planning, billing and recordkeeping, personnel, and physical distribution and logistics, are classified in Industry 56111, Office Administrative Services."
 551,Management of Companies and Enterprises,3,Subsector,55,55,yes,"Industries in the Management of Companies and Enterprises subsector include three main types of establishments: (1) those that hold the securities of (or other equity interests in) companies and enterprises; (2) those (except government establishments) that administer, oversee, and manage other establishments of the company or enterprise but do not hold the securities of these establishments; and (3) those that both administer, oversee, and manage other establishments of the company or enterprise and hold the securities of (or other equity interests in) these establishments.  Those establishments that administer, oversee, and manage normally undertake the strategic or organizational planning and decision-making role of the company or enterprise."
-5511,Management of Companies and Enterprises,4,Industry group,551,55,yes,NULL
+5511,Management of Companies and Enterprises,4,Industry group,551,55,yes,
 55111,Management of Companies and Enterprises,5,NAICS industry,5511,55,yes,"This industry comprises (1) establishments primarily engaged in holding the securities of (or other equity interests in) companies and enterprises for the purpose of owning a controlling interest or influencing management decisions or (2) establishments (except government establishments) that administer, oversee, and manage other establishments of the company or enterprise and that normally undertake the strategic or organizational planning and decision-making role of the company or enterprise.  Establishments that administer, oversee, and manage may hold the securities of the company or enterprise.
 
 Cross-References."
@@ -6699,12 +6699,12 @@ Many of the activities in this subsector are ongoing routine support functions t
 The industries in this subsector cannot be viewed as strictly ""support.""  The Travel Arrangement and Reservation Services industry group includes travel agents, tour operators, and providers of other travel arrangement services, such as hotel and restaurant reservations and arranging the purchase of tickets, serving many types of clients, including individual consumers.  This group was placed in this subsector because the services are often of the ""support"" nature (e.g., travel arrangement) to businesses and other organizations that purchase such services.
 
 The administrative and management activities performed by establishments in this sector are typically on a contract or fee basis.  These activities may also be performed by establishments that are part of the company or enterprise.  However, establishments involved in administering, overseeing, and managing other establishments of the company or enterprise are classified in Sector 55, Management of Companies and Enterprises.  Establishments in Sector 55, Management of Companies and Enterprises, normally undertake the strategic and organizational planning and decision-making role of the company or enterprise.  Government establishments engaged in administering, overseeing, and managing governmental programs are classified in Sector 92, Public Administration."
-5611,Office Administrative Services,4,Industry group,561,56,yes,NULL
+5611,Office Administrative Services,4,Industry group,561,56,yes,
 56111,Office Administrative Services,5,NAICS industry,5611,56,yes,See industry description for 561110.
 561110,Office Administrative Services,6,National industry,56111,56,no,"This industry comprises establishments primarily engaged in providing a range of day-to-day office administrative services, such as financial planning; billing and recordkeeping; personnel; and physical distribution and logistics, for others on a contract or fee basis.  These establishments do not provide operating staff to carry out the complete operations of a business.
 
 Cross-References. Establishments primarily engaged in--"
-5612,Facilities Support Services,4,Industry group,561,56,yes,NULL
+5612,Facilities Support Services,4,Industry group,561,56,yes,
 56121,Facilities Support Services,5,NAICS industry,5612,56,yes,See industry description for 561210.
 561210,Facilities Support Services,6,National industry,56121,56,no,"This industry comprises establishments primarily engaged in providing operating staff to perform a combination of support services within a client's facilities.  Establishments in this industry typically provide a combination of services, such as janitorial, maintenance, trash disposal, guard and security, mail routing, reception, laundry, and related services to support operations within facilities.  These establishments provide operating staff to carry out these support activities, but are not involved with or responsible for the core business or activities of the client.  Establishments providing facilities (except computer and/or data processing) operation support services and establishments providing private jail services or operating correctional facilities (i.e., jails) on a contract or fee basis are included in this industry.
 
@@ -6990,7 +6990,7 @@ Cross-References. Establishments primarily engaged in--"
 562,Waste Management and Remediation Services,3,Subsector,56,56,yes,"Industries in the Waste Management and Remediation Services subsector group establishments engaged in the collection, treatment, and disposal of waste materials.  This includes establishments engaged in local hauling of waste materials; operating materials recovery facilities (i.e., those that sort recyclable materials from the trash stream); providing remediation services (i.e., those that provide for the cleanup of contaminated buildings, mine sites, soil, or ground water); and providing septic pumping and other miscellaneous waste management services.  There are three industry groups within the subsector that separate these activities into waste collection, waste treatment and disposal, and remediation and other waste management.
 
 Excluded from this subsector are establishments primarily engaged in collecting, treating, and disposing waste through sewer systems or sewage treatment facilities that are classified in Industry 22132, Sewage Treatment Facilities, and establishments primarily engaged in long-distance hauling of waste materials that are classified in Industry 48423, Specialized Freight (except Used Goods) Trucking, Long-Distance.  Also, there are some activities that appear to be related to waste management, but that are not included in this subsector.  For example, establishments primarily engaged in providing waste management consulting services are classified in Industry 54162, Environmental Consulting Services."
-5621,Waste Collection,4,Industry group,562,56,no,NULL
+5621,Waste Collection,4,Industry group,562,56,no,
 56211,Waste Collection,5,NAICS industry,5621,56,no,"This industry comprises establishments primarily engaged in (1) collecting and/or hauling hazardous waste, nonhazardous waste, and/or recyclable materials within a local area and/or (2) operating hazardous or nonhazardous waste transfer stations.  Hazardous waste collection establishments may be responsible for the identification, treatment, packaging, and labeling of waste for the purposes of transport.
 
 Cross-References. Establishments primarily engaged in--"
@@ -7003,7 +7003,7 @@ Cross-References. Establishments primarily engaged in--"
 562119,Other Waste Collection,6,National industry,56211,56,no,"This U.S. industry comprises establishments primarily engaged in collecting and/or hauling waste (except nonhazardous solid waste and hazardous waste) within a local area.  Establishments engaged in brush or rubble removal services are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
-5622,Waste Treatment and Disposal,4,Industry group,562,56,no,NULL
+5622,Waste Treatment and Disposal,4,Industry group,562,56,no,
 56221,Waste Treatment and Disposal,5,NAICS industry,5622,56,no,"This industry comprises establishments primarily engaged in (1) operating waste treatment or disposal facilities (except sewer systems or sewage treatment facilities) or (2) the combined activity of collecting and/or hauling of waste materials within a local area and operating waste treatment or disposal facilities.  Waste combustors or incinerators (including those that may produce byproducts, such as electricity), solid waste landfills, and compost dumps are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
@@ -7068,7 +7068,7 @@ The subsector is structured according to level and type of educational services.
 Establishments that manage schools and other educational establishments on a contractual basis are classified in this subsector if they both manage the operation and provide the operating staff.  Such establishments are classified in the Educational Services subsector based on the type of facility managed and operated.
 
 Excluded from this subsector are establishments primarily engaged in publishing educational software or other educational materials without providing instruction.  These establishments are classified in Subsector 513, Publishing Industries.  Establishments that manage schools and other educational establishments on a contract or fee basis without providing the operating staff are classified in Subsector 561, Administrative and Support Services.  Establishments primarily engaged in providing vocational rehabilitation services and establishments primarily engaged in providing child care services are classified in Subsector 624, Social Assistance."
-6111,Elementary and Secondary Schools,4,Industry group,611,61,yes,NULL
+6111,Elementary and Secondary Schools,4,Industry group,611,61,yes,
 61111,Elementary and Secondary Schools,5,NAICS industry,6111,61,no,See industry description for 611110.
 611110,Elementary and Secondary Schools,6,National industry,61111,61,no,"This industry comprises establishments primarily engaged in furnishing academic courses and associated course work that comprise a basic preparatory education.  A basic preparatory education ordinarily constitutes kindergarten through 12th grade.  This industry includes school boards and school districts.
 
@@ -7085,12 +7085,12 @@ Schools for the physically disabled, elementary or secondary
 
 
 Cross-References."
-6112,Junior Colleges,4,Industry group,611,61,yes,NULL
+6112,Junior Colleges,4,Industry group,611,61,yes,
 61121,Junior Colleges,5,NAICS industry,6112,61,yes,See industry description for 611210.
 611210,Junior Colleges,6,National industry,61121,61,no,"This industry comprises establishments primarily engaged in furnishing academic, or academic and technical, courses and granting associate degrees, certificates, or diplomas below the baccalaureate level.  The requirement for admission to an associate or equivalent degree program is at least a high school diploma or equivalent general academic training.  Instruction may be provided in diverse settings, such as the establishment's or client's training facilities, educational institutions, the workplace, or the home, and through diverse means, such as correspondence, television, the Internet, or other electronic and distance-learning methods.  The training provided by these establishments may include the use of simulators and simulation methods.
 
 Cross-References."
-6113,"Colleges, Universities, and Professional Schools",4,Industry group,611,61,yes,NULL
+6113,"Colleges, Universities, and Professional Schools",4,Industry group,611,61,yes,
 61131,"Colleges, Universities, and Professional Schools",5,NAICS industry,6113,61,yes,See industry description for 611310.
 611310,"Colleges, Universities, and Professional Schools",6,National industry,61131,61,no,"This industry comprises establishments primarily engaged in furnishing academic courses and granting degrees at baccalaureate or graduate levels.  The requirement for admission is at least a high school diploma or equivalent general academic training.  Instruction may be provided in diverse settings, such as the establishment's or client's training facilities, educational institutions, the workplace, or the home, and through diverse means, such as correspondence, television, the Internet, or other electronic and distance-learning methods.  The training provided by these establishments may include the use of simulators and simulation methods.
 
@@ -7117,7 +7117,7 @@ Cross-References. Establishments primarily engaged in--"
 611430,Professional and Management Development Training,6,National industry,61143,61,no,"This industry comprises establishments primarily engaged in offering an array of short duration courses and seminars for management and professional development.  Training for career development may be provided directly to individuals or through employers' training programs, and courses may be customized or modified to meet the special needs of customers.  Instruction may be provided in diverse settings, such as the establishment's or client's training facilities, educational institutions, the workplace, or the home, and through diverse means, such as correspondence, television, the Internet, or other electronic and distance-learning methods.  The training provided by these establishments may include the use of simulators and simulation methods.
 
 Cross-References. Establishments primarily engaged in--"
-6115,Technical and Trade Schools,4,Industry group,611,61,yes,NULL
+6115,Technical and Trade Schools,4,Industry group,611,61,yes,
 61151,Technical and Trade Schools,5,NAICS industry,6115,61,yes,"This industry comprises establishments primarily engaged in offering vocational and technical training in a variety of technical subjects and trades.  The training often leads to job-specific certification.  Instruction may be provided in diverse settings, such as the establishment's or client's training facilities, educational institutions, the workplace, or the home, and through diverse means, such as correspondence, television, the Internet, or other electronic and distance-learning methods.  The training provided by these establishments may include the use of simulators and simulation methods.
 
 Illustrative Examples:
@@ -7229,7 +7229,7 @@ Yoga instruction, camps or schools
 
 
 Cross-References. Establishments primarily engaged in--"
-6117,Educational Support Services,4,Industry group,611,61,yes,NULL
+6117,Educational Support Services,4,Industry group,611,61,yes,
 61171,Educational Support Services,5,NAICS industry,6117,61,yes,See industry description for 611710.
 611710,Educational Support Services,6,National industry,61171,61,no,"This industry comprises establishments primarily engaged in providing non-instructional services that support educational processes or systems.
 
@@ -7249,7 +7249,7 @@ The Health Care and Social Assistance sector comprises establishments providing 
 
 Excluded from this sector are yoga and aerobics instruction in Subsector 611, Educational Services, physical fitness facilities in Subsector 713, Amusement, Gambling, and Recreation Industries, and personal fitness training services and non-medical diet and weight reducing centers in Subsector 812, Personal and Laundry Services.  Although these can be viewed as health services, these services are not typically delivered by health practitioners."
 621,Ambulatory Health Care Services,3,Subsector,62,62,yes,"Industries in the Ambulatory Health Care Services subsector provide health care services directly or indirectly to ambulatory patients and do not usually provide inpatient services.  Health practitioners in this subsector provide outpatient services, with the facilities and equipment not usually being the most significant part of the production process."
-6211,Offices of Physicians,4,Industry group,621,62,yes,NULL
+6211,Offices of Physicians,4,Industry group,621,62,yes,
 62111,Offices of Physicians,5,NAICS industry,6211,62,yes,"This industry comprises establishments of health practitioners having the degree of M.D. (Doctor of Medicine) or D.O. (Doctor of Osteopathic Medicine) primarily engaged in the independent practice of general or specialized medicine (e.g., anesthesiology, oncology, ophthalmology, psychiatry) or surgery.  These practitioners operate private or group practices in their own offices (e.g., centers, clinics) or in the facilities of others, such as hospitals or HMO medical centers.
 
 Cross-References."
@@ -7259,7 +7259,7 @@ Cross-References."
 621112,"Offices of Physicians, Mental Health Specialists",6,National industry,62111,62,no,"This U.S. industry comprises establishments of health practitioners having the degree of M.D. (Doctor of Medicine) or D.O. (Doctor of Osteopathic Medicine) primarily engaged in the independent practice of psychiatry or psychoanalysis.  These practitioners operate private or group practices in their own offices (e.g., centers, clinics) or in the facilities of others, such as hospitals or HMO medical centers.
 
 Cross-References."
-6212,Offices of Dentists,4,Industry group,621,62,yes,NULL
+6212,Offices of Dentists,4,Industry group,621,62,yes,
 62121,Offices of Dentists,5,NAICS industry,6212,62,yes,See industry description for 621210.
 621210,Offices of Dentists,6,National industry,62121,62,no,"This industry comprises establishments of health practitioners having the degree of D.M.D. (Doctor of Dental Medicine), D.D.S. (Doctor of Dental Surgery), or D.D.Sc. (Doctor of Dental Science) primarily engaged in the independent practice of general or specialized dentistry or dental surgery.  These practitioners operate private or group practices in their own offices (e.g., centers, clinics) or in the facilities of others, such as hospitals or HMO medical centers.  They can provide either comprehensive preventive, cosmetic, or emergency care, or specialize in a single field of dentistry.
 
@@ -7389,7 +7389,7 @@ Outpatient sleep disorder centers and clinics
 
 
 Cross-References."
-6215,Medical and Diagnostic Laboratories,4,Industry group,621,62,yes,NULL
+6215,Medical and Diagnostic Laboratories,4,Industry group,621,62,yes,
 62151,Medical and Diagnostic Laboratories,5,NAICS industry,6215,62,yes,"This industry comprises establishments known as medical and diagnostic laboratories primarily engaged in providing analytic or diagnostic services, including body fluid analysis and diagnostic imaging, generally to the medical profession or to the patient on referral from a health practitioner.
 
 Illustrative Examples:
@@ -7423,7 +7423,7 @@ Medical radiological laboratories
 Dental or medical X-ray laboratories
 Ultrasound imaging centers
 Magnetic resonance imaging (MRI) centers"
-6216,Home Health Care Services,4,Industry group,621,62,yes,NULL
+6216,Home Health Care Services,4,Industry group,621,62,yes,
 62161,Home Health Care Services,5,NAICS industry,6216,62,yes,See industry description for 621610.
 621610,Home Health Care Services,6,National industry,62161,62,no,"This industry comprises establishments primarily engaged in providing skilled nursing services in the home, along with a range of the following: personal care services; homemaker and companion services; physical therapy; medical social services; medications; medical equipment and supplies; counseling; 24-hour home care; occupation and vocational therapy; dietary and nutritional services; speech therapy; audiology; and high-tech care, such as intravenous therapy.
 
@@ -7471,21 +7471,21 @@ Pacemaker monitoring services
 
 Cross-References."
 622,Hospitals,3,Subsector,62,62,yes,"Industries in the Hospitals subsector provide medical, diagnostic, and treatment services that include physician, nursing, and other health services to inpatients and the specialized accommodation services required by inpatients.  Hospitals may also provide outpatient services as a secondary activity.  Establishments in the Hospitals subsector provide inpatient health services, many of which can only be provided using the specialized facilities and equipment that form a significant and integral part of the production process."
-6221,General Medical and Surgical Hospitals,4,Industry group,622,62,yes,NULL
+6221,General Medical and Surgical Hospitals,4,Industry group,622,62,yes,
 62211,General Medical and Surgical Hospitals,5,NAICS industry,6221,62,yes,See industry description for 622110.
 622110,General Medical and Surgical Hospitals,6,National industry,62211,62,no,"This industry comprises establishments known and licensed as general medical and surgical hospitals primarily engaged in providing diagnostic and medical treatment (both surgical and nonsurgical) to inpatients with any of a wide variety of medical conditions.  These establishments maintain inpatient beds and provide patients with food services that meet their nutritional requirements.  These hospitals have an organized staff of physicians and other medical staff to provide patient care services.  These establishments usually provide other services, such as outpatient services, anatomical pathology services, diagnostic X-ray services, clinical laboratory services, operating room services for a variety of procedures, and pharmacy services."
-6222,Psychiatric and Substance Abuse Hospitals,4,Industry group,622,62,yes,NULL
+6222,Psychiatric and Substance Abuse Hospitals,4,Industry group,622,62,yes,
 62221,Psychiatric and Substance Abuse Hospitals,5,NAICS industry,6222,62,yes,See industry description for 622210.
 622210,Psychiatric and Substance Abuse Hospitals,6,National industry,62221,62,no,"This industry comprises establishments known and licensed as psychiatric and substance abuse hospitals primarily engaged in providing diagnostic, medical treatment, and monitoring services for inpatients who suffer from mental illness or substance abuse disorders.  The treatment often requires an extended stay in the hospital.  These establishments maintain inpatient beds and provide patients with food services that meet their nutritional requirements.  They have an organized staff of physicians and other medical staff to provide patient care services.  Psychiatric, psychological, and social work services are available at the facility.  These hospitals usually provide other services, such as outpatient services, clinical laboratory services, diagnostic X-ray services, and electroencephalograph services.
 
 Cross-References."
-6223,Specialty (except Psychiatric and Substance Abuse) Hospitals,4,Industry group,622,62,yes,NULL
+6223,Specialty (except Psychiatric and Substance Abuse) Hospitals,4,Industry group,622,62,yes,
 62231,Specialty (except Psychiatric and Substance Abuse) Hospitals,5,NAICS industry,6223,62,yes,See industry description for 622310.
 622310,Specialty (except Psychiatric and Substance Abuse) Hospitals,6,National industry,62231,62,no,"This industry comprises establishments known and licensed as specialty hospitals primarily engaged in providing diagnostic and medical treatment to inpatients with a specific type of disease or medical condition (except psychiatric or substance abuse).  Hospitals providing long-term care for the chronically ill and hospitals providing rehabilitation, restorative, and adjustive services to physically challenged or disabled people are included in this industry.  These establishments maintain inpatient beds and provide patients with food services that meet their nutritional requirements.  They have an organized staff of physicians and other medical staff to provide patient care services.  These hospitals may provide other services, such as outpatient services, diagnostic X-ray services, clinical laboratory services, operating room services, physical therapy services, educational and vocational services, and psychological and social work services.
 
 Cross-References."
 623,Nursing and Residential Care Facilities,3,Subsector,62,62,yes,"Industries in the Nursing and Residential Care Facilities subsector provide residential care combined with either nursing, supervisory, or other types of care as required by the residents.  In this subsector, the facilities are a significant part of the production process, and the care provided is a mix of health and social services with the health services being largely some level of nursing services."
-6231,Nursing Care Facilities (Skilled Nursing Facilities),4,Industry group,623,62,yes,NULL
+6231,Nursing Care Facilities (Skilled Nursing Facilities),4,Industry group,623,62,yes,
 62311,Nursing Care Facilities (Skilled Nursing Facilities),5,NAICS industry,6231,62,yes,See industry description for 623110.
 623110,Nursing Care Facilities (Skilled Nursing Facilities),6,National industry,62311,62,no,"This industry comprises establishments primarily engaged in providing inpatient nursing and rehabilitative services.  The care is generally provided for an extended period of time to individuals requiring nursing care.  These establishments have a permanent core staff of registered or licensed practical nurses who, along with other staff, provide nursing and continuous personal care services.
 
@@ -7517,7 +7517,7 @@ Residential group homes for the emotionally disturbed
 
 
 Cross-References."
-6233,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,4,Industry group,623,62,yes,NULL
+6233,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,4,Industry group,623,62,yes,
 62331,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,5,NAICS industry,6233,62,yes,"This industry comprises establishments primarily engaged in providing residential and personal care services for (1) the elderly and other persons who are unable to fully care for themselves and/or (2) the elderly and other persons who do not desire to live independently.  The care typically includes room, board, supervision, and assistance in daily living, such as housekeeping services.  In some instances, these establishments provide skilled nursing care for residents in separate on-site facilities.
 
 Illustrative Examples:
@@ -7541,7 +7541,7 @@ Rest homes without nursing care
 
 
 Cross-References."
-6239,Other Residential Care Facilities,4,Industry group,623,62,yes,NULL
+6239,Other Residential Care Facilities,4,Industry group,623,62,yes,
 62399,Other Residential Care Facilities,5,NAICS industry,6239,62,yes,See industry description for 623990.
 623990,Other Residential Care Facilities,6,National industry,62399,62,no,"This industry comprises establishments primarily engaged in providing residential care (except residential intellectual and developmental disability facilities, residential mental health and substance abuse facilities, continuing care retirement communities, and assisted living facilities for the elderly).  These establishments also provide supervision and personal care services.
 
@@ -7609,12 +7609,12 @@ Cross-References."
 Cross-References."
 62423,Emergency and Other Relief Services,5,NAICS industry,6242,62,yes,See industry description for 624230.
 624230,Emergency and Other Relief Services,6,National industry,62423,62,no,"This industry comprises establishments primarily engaged in providing food, shelter, clothing, medical relief, resettlement, and counseling to victims of domestic or international disasters or conflicts (e.g., wars)."
-6243,Vocational Rehabilitation Services,4,Industry group,624,62,yes,NULL
+6243,Vocational Rehabilitation Services,4,Industry group,624,62,yes,
 62431,Vocational Rehabilitation Services,5,NAICS industry,6243,62,yes,See industry description for 624310.
 624310,Vocational Rehabilitation Services,6,National industry,62431,62,no,"This industry comprises (1) establishments primarily engaged in providing vocational rehabilitation or habilitation services, such as job counseling, job training, and work experience, to unemployed and underemployed persons, persons with disabilities, and persons who have a job market disadvantage because of lack of education, job skill, or experience and (2) establishments primarily engaged in providing training and employment to persons with disabilities.  Vocational rehabilitation job training facilities (except schools) and sheltered workshops (i.e., work experience centers) are included in this industry.
 
 Cross-References."
-6244,Child Care Services,4,Industry group,624,62,yes,NULL
+6244,Child Care Services,4,Industry group,624,62,yes,
 62441,Child Care Services,5,NAICS industry,6244,62,yes,See industry description for 624410.
 624410,Child Care Services,6,National industry,62441,62,no,"This industry comprises establishments primarily engaged in providing care and early learning opportunities for infants and children.  These establishments generally care for children from birth through school age and may also offer pre-kindergarten, kindergarten, and/or before- or after-school educational programs.  The care and early learning provided by these establishments may include opportunities for development in health, social and emotional learning, and family engagement.
 
@@ -7684,7 +7684,7 @@ Magic shows
 
 
 Cross-References."
-7112,Spectator Sports,4,Industry group,711,71,yes,NULL
+7112,Spectator Sports,4,Industry group,711,71,yes,
 71121,Spectator Sports,5,NAICS industry,7112,71,yes,"This industry comprises (1) sports teams or clubs primarily participating in live sporting events before a paying audience; (2) establishments primarily engaged in operating racetracks without casinos; (3) independent athletes engaged in participating in live sporting or racing events before a paying audience; (4) owners of racing participants, such as cars, dogs, and horses, primarily engaged in entering them in racing events or other spectator sports events; and (5) establishments, such as sports trainers, primarily engaged in providing specialized services to support participants in sports events or competitions.  The sports teams and clubs included in this industry may or may not operate their own arena, stadium, or other facility for presenting their games or other spectator sports events.
 
 Cross-References."
@@ -7706,7 +7706,7 @@ Cross-References. Establishments primarily engaged in--"
 711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",6,National industry,71132,71,no,"This industry comprises promoters primarily engaged in organizing, promoting, and/or managing live performing arts productions, sports events, and similar events, such as state fairs, county fairs, agricultural fairs, concerts, and festivals, in facilities that are managed and operated by others.  Theatrical (except motion picture) booking agencies are included in this industry.
 
 Cross-References. Establishments primarily engaged in--"
-7114,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",4,Industry group,711,71,yes,NULL
+7114,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",4,Industry group,711,71,yes,
 71141,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",5,NAICS industry,7114,71,yes,See industry description for 711410.
 711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",6,National industry,71141,71,no,"This industry comprises establishments of agents and managers primarily engaged in representing and/or managing creative and performing artists, sports figures, entertainers, and other public figures.  The representation and management includes activities, such as representing clients in contract negotiations; managing or organizing clients' financial affairs; and generally promoting the careers of their clients.
 
@@ -7720,7 +7720,7 @@ Modeling agents
 
 
 Cross-References."
-7115,"Independent Artists, Writers, and Performers",4,Industry group,711,71,yes,NULL
+7115,"Independent Artists, Writers, and Performers",4,Industry group,711,71,yes,
 71151,"Independent Artists, Writers, and Performers",5,NAICS industry,7115,71,yes,See industry description for 711510.
 711510,"Independent Artists, Writers, and Performers",6,National industry,71151,71,no,"This industry comprises independent (i.e., freelance) individuals primarily engaged in performing in artistic productions, in creating artistic and cultural works or productions, or in providing technical expertise necessary for these productions.  This industry also includes athletes and other celebrities exclusively engaged in endorsing products and making speeches or public appearances for which they receive a fee.
 
@@ -7742,7 +7742,7 @@ Independent technical writers
 
 Cross-References."
 712,"Museums, Historical Sites, and Similar Institutions",3,Subsector,71,71,yes,"Industries in the Museums, Historical Sites, and Similar Institutions subsector engage in the preservation and exhibition of objects, sites, and natural wonders of historical, cultural, and/or educational value."
-7121,"Museums, Historical Sites, and Similar Institutions",4,Industry group,712,71,yes,NULL
+7121,"Museums, Historical Sites, and Similar Institutions",4,Industry group,712,71,yes,
 71211,Museums,5,NAICS industry,7121,71,yes,See industry description for 712110.
 712110,Museums,6,National industry,71211,71,no,"This industry comprises establishments primarily engaged in the preservation and exhibition of objects of historical, cultural, and/or educational value.
 
@@ -7909,7 +7909,7 @@ Hostels
 
 
 Cross-References. Establishments primarily engaged in--"
-7212,RV (Recreational Vehicle) Parks and Recreational Camps,4,Industry group,721,72,yes,NULL
+7212,RV (Recreational Vehicle) Parks and Recreational Camps,4,Industry group,721,72,yes,
 72121,RV (Recreational Vehicle) Parks and Recreational Camps,5,NAICS industry,7212,72,yes,"This industry comprises establishments primarily engaged in operating recreational vehicle parks and campgrounds and recreational and vacation camps.  These establishments cater to outdoor enthusiasts and are characterized by the type of accommodation and by the nature and the range of recreational facilities and activities provided to their clients.
 
 Illustrative Examples:
@@ -7939,7 +7939,7 @@ Outdoor adventure retreats with accommodation facilities
 
 
 Cross-References. Establishments primarily engaged in--"
-7213,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",4,Industry group,721,72,yes,NULL
+7213,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",4,Industry group,721,72,yes,
 72131,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",5,NAICS industry,7213,72,yes,See industry description for 721310.
 721310,"Rooming and Boarding Houses, Dormitories, and Workers' Camps",6,National industry,72131,72,no,"This industry comprises establishments primarily engaged in operating rooming and boarding houses and similar facilities, such as fraternity houses, sorority houses, off campus dormitories, residential clubs, and workers' camps.  These establishments provide temporary or longer-term accommodations, which, for the period of occupancy, may serve as a principal residence.  These establishments also may provide complementary services, such as housekeeping, meals, and laundry services.
 
@@ -7985,12 +7985,12 @@ Mobile snack stands
 
 
 Cross-References. Establishments primarily engaged in--"
-7224,Drinking Places (Alcoholic Beverages),4,Industry group,722,72,yes,NULL
+7224,Drinking Places (Alcoholic Beverages),4,Industry group,722,72,yes,
 72241,Drinking Places (Alcoholic Beverages),5,NAICS industry,7224,72,yes,See industry description for 722410.
 722410,Drinking Places (Alcoholic Beverages),6,National industry,72241,72,no,"This industry comprises establishments known as bars, taverns, nightclubs, or drinking places primarily engaged in preparing and serving alcoholic beverages for immediate consumption.  These establishments may also provide limited food services.
 
 Cross-References. Establishments primarily engaged in--"
-7225,Restaurants and Other Eating Places,4,Industry group,722,72,yes,NULL
+7225,Restaurants and Other Eating Places,4,Industry group,722,72,yes,
 72251,Restaurants and Other Eating Places,5,NAICS industry,7225,72,yes,"This industry comprises establishments primarily engaged in one of the following: (1) providing food services to patrons who order and are served while seated (i.e., waiter/waitress service) and pay after eating; (2) providing food services to patrons who generally order or select items (e.g., at a counter, in a buffet line) and pay before eating; or (3) preparing and/or serving a specialty snack (e.g., ice cream, frozen yogurt, cookies) and/or nonalcoholic beverages (e.g., coffee, juices, sodas) for consumption on or near the premises.
 
 Cross-References. Establishments primarily engaged in--"
@@ -8129,12 +8129,12 @@ Automotive rustproofing and undercoating shops
 
 
 Cross-References. Establishments primarily engaged in--"
-8112,Electronic and Precision Equipment Repair and Maintenance,4,Industry group,811,81,yes,NULL
+8112,Electronic and Precision Equipment Repair and Maintenance,4,Industry group,811,81,yes,
 81121,Electronic and Precision Equipment Repair and Maintenance,5,NAICS industry,8112,81,yes,See industry description for 811210.
 811210,Electronic and Precision Equipment Repair and Maintenance,6,National industry,81121,81,no,"This industry comprises establishments primarily engaged in repairing and maintaining one or more of the following: (1) consumer electronic equipment; (2) computers; (3) office machines; (4) communication equipment; and (5) other electronic and precision equipment and instruments, without retailing these products as new.  Establishments in this industry repair items, such as microscopes, radar and sonar equipment, televisions, stereos, video recorders, computers, fax machines, photocopying machines, two-way radios, cellular telephones, and other communications equipment, scientific instruments, and medical equipment.
 
 Cross-References. Establishments primarily engaged in--"
-8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,4,Industry group,811,81,yes,NULL
+8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,4,Industry group,811,81,yes,
 81131,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,5,NAICS industry,8113,81,yes,See industry description for 811310.
 811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,6,National industry,81131,81,no,"This industry comprises establishments primarily engaged in the repair and maintenance of commercial and industrial machinery and equipment.  Establishments in this industry either sharpen/install commercial and industrial machinery blades and saws or provide welding (e.g., automotive, general) repair services; or repair agricultural and other heavy and industrial machinery and equipment (e.g., forklifts and other material handling equipment, machine tools, commercial refrigeration equipment, construction equipment, and mining machinery).
 
@@ -8298,7 +8298,7 @@ Cross-References. Establishments primarily engaged in--"
 813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",3,Subsector,81,81,yes,"Industries in the Religious, Grantmaking, Civic, Professional, and Similar Organizations subsector group establishments that organize and promote religious activities; support various causes through grantmaking; advocate various social and political causes; and promote and defend the interests of their members.
 
 The industry groups within the subsector are defined in terms of their activities, such as establishments that provide funding for specific causes or for a variety of charitable causes; establishments that advocate and actively promote causes and beliefs for the public good; and establishments that have an active membership structure to promote causes and represent the interests of their members.  Establishments in this subsector may publish newsletters, books, and periodicals for distribution to their members."
-8131,Religious Organizations,4,Industry group,813,81,no,NULL
+8131,Religious Organizations,4,Industry group,813,81,no,
 81311,Religious Organizations,5,NAICS industry,8131,81,no,See industry description for 813110.
 813110,Religious Organizations,6,National industry,81311,81,no,"This industry comprises (1) establishments primarily engaged in operating religious organizations, such as churches, religious temples, mosques, and monasteries, and/or (2) establishments primarily engaged in administering an organized religion or promoting religious activities.
 
@@ -8313,7 +8313,7 @@ Temples, religious
 
 
 Cross-References."
-8132,Grantmaking and Giving Services,4,Industry group,813,81,no,NULL
+8132,Grantmaking and Giving Services,4,Industry group,813,81,no,
 81321,Grantmaking and Giving Services,5,NAICS industry,8132,81,no,"This industry comprises (1) establishments known as grantmaking foundations or charitable trusts and (2) establishments primarily engaged in raising funds for a wide range of social welfare activities, such as health, educational, scientific, and cultural activities.
 
 Cross-References. Establishments primarily engaged in--"
@@ -8351,7 +8351,7 @@ United funds for colleges
 
 
 Cross-References."
-8133,Social Advocacy Organizations,4,Industry group,813,81,no,NULL
+8133,Social Advocacy Organizations,4,Industry group,813,81,no,
 81331,Social Advocacy Organizations,5,NAICS industry,8133,81,no,"This industry comprises establishments primarily engaged in promoting a particular cause or working for the realization of a specific social or political goal to benefit a broad or specific constituency.  These organizations may solicit contributions and offer memberships to support these goals.
 
 Illustrative Examples:
@@ -8400,7 +8400,7 @@ Peace advocacy organizations
 
 
 Cross-References. Establishments primarily engaged in--"
-8134,Civic and Social Organizations,4,Industry group,813,81,no,NULL
+8134,Civic and Social Organizations,4,Industry group,813,81,no,
 81341,Civic and Social Organizations,5,NAICS industry,8134,81,no,See industry description for 813410.
 813410,Civic and Social Organizations,6,National industry,81341,81,no,"This industry comprises establishments primarily engaged in promoting the civic and social interests of their members.  Establishments in this industry may operate bars and restaurants for their members.
 
@@ -8480,7 +8480,7 @@ Cooperative owners' associations
 
 Cross-References. Establishments primarily engaged in--"
 814,Private Households,3,Subsector,81,81,yes,"The Private Households subsector includes private households that engage in employing workers on or about the premises in activities primarily concerned with the operation of the household.  These private households may employ individuals, such as cooks, maids, nannies, butlers, non-medical personal care aides, and outside workers, such as gardeners, caretakers, and other maintenance workers."
-8141,Private Households,4,Industry group,814,81,yes,NULL
+8141,Private Households,4,Industry group,814,81,yes,
 81411,Private Households,5,NAICS industry,8141,81,yes,See industry description for 814110.
 814110,Private Households,6,National industry,81411,81,no,"This industry comprises private households primarily engaged in employing workers on or about the premises in activities primarily concerned with the operation of the household.  These private households may employ individuals, such as cooks, maids, nannies, butlers, non-medical personal care aides, and outside workers, such as gardeners, caretakers, and other maintenance workers.
 
@@ -8495,7 +8495,7 @@ As a practical matter, it is difficult to identify separate establishment detail
 
 Examples of government-provided goods and services that are classified in sectors other than Public Administration include: schools, classified in Sector 61, Educational Services; health care facilities, classified in Sector 62, Health Care and Social Assistance; establishments operating transportation facilities, classified in Sector 48-49, Transportation and Warehousing; the operation of utilities, classified in Sector 22, Utilities; and the Government Printing Office, classified in Subsector 323, Printing and Related Support Activities."
 921,"Executive, Legislative, and Other General Government Support",3,Subsector,92,92,no,"The Executive, Legislative, and Other General Government Support subsector groups offices of government executives, legislative bodies, public finance, and general government support."
-9211,"Executive, Legislative, and Other General Government Support",4,Industry group,921,92,no,NULL
+9211,"Executive, Legislative, and Other General Government Support",4,Industry group,921,92,no,
 92111,Executive Offices,5,NAICS industry,9211,92,no,See industry description for 921110.
 921110,Executive Offices,6,National industry,92111,92,no,"This industry comprises government establishments serving as offices of chief executives and their advisory committees and commissions.  This industry includes offices of the president, governors, and mayors, in addition to executive advisory commissions."
 92112,Legislative Bodies,5,NAICS industry,9211,92,no,See industry description for 921120.
@@ -8526,7 +8526,7 @@ General services departments, government
 
 Cross-References."
 922,"Justice, Public Order, and Safety Activities",3,Subsector,92,92,no,"The Justice, Public Order, and Safety Activities subsector groups government establishments engaged in the administration of justice, public order, and safety programs."
-9221,"Justice, Public Order, and Safety Activities",4,Industry group,922,92,no,NULL
+9221,"Justice, Public Order, and Safety Activities",4,Industry group,922,92,no,
 92211,Courts,5,NAICS industry,9221,92,no,See industry description for 922110.
 922110,Courts,6,National industry,92211,92,no,"This industry comprises civilian courts of law (except American Indian and Alaska Native tribal courts).  Included in this industry are civilian courts, courts of law, and sheriffs' offices conducting court functions only.
 
@@ -8581,7 +8581,7 @@ Public safety bureaus and statistics centers, government
 
 Cross-References."
 923,Administration of Human Resource Programs,3,Subsector,92,92,no,The Administration of Human Resource Programs subsector groups government establishments primarily engaged in the administration of human resource programs.
-9231,Administration of Human Resource Programs,4,Industry group,923,92,no,NULL
+9231,Administration of Human Resource Programs,4,Industry group,923,92,no,
 92311,Administration of Education Programs,5,NAICS industry,9231,92,no,See industry description for 923110.
 923110,Administration of Education Programs,6,National industry,92311,92,no,"This industry comprises government establishments primarily engaged in the central coordination, planning, supervision, and administration of funds, policies, intergovernmental activities, statistical reports and data collection, and centralized programs for educational administration.  Government scholarship programs are included in this industry.
 
@@ -8616,7 +8616,7 @@ Cross-References. Government establishments primarily engaged in--"
 
 Cross-References."
 924,Administration of Environmental Quality Programs,3,Subsector,92,92,no,The Administration of Environmental Quality Programs subsector groups government establishments primarily engaged in the administration of environmental quality.
-9241,Administration of Environmental Quality Programs,4,Industry group,924,92,no,NULL
+9241,Administration of Environmental Quality Programs,4,Industry group,924,92,no,
 92411,Administration of Air and Water Resource and Solid Waste Management Programs,5,NAICS industry,9241,92,no,See industry description for 924110.
 924110,Administration of Air and Water Resource and Solid Waste Management Programs,6,National industry,92411,92,no,"This industry comprises government establishments primarily engaged in one or more of the following: (1) the administration, regulation, and enforcement of air and water resource programs; (2) the administration and regulation of solid waste management programs; (3) the administration and regulation of water and air pollution control and prevention programs; (4) the administration and regulation of flood control programs; (5) the administration and regulation of drainage development and water resource consumption programs; (6) the administration and regulation of toxic waste removal and cleanup programs; and (7) coordination of these activities at intergovernmental levels.
 
@@ -8634,7 +8634,7 @@ Cross-References. Government establishments primarily engaged in--"
 
 Cross-References. Government establishments primarily engaged in--"
 925,"Administration of Housing Programs, Urban Planning, and Community Development",3,Subsector,92,92,no,"The Administration of Housing Programs, Urban Planning, and Community Development subsector groups government establishments primarily engaged in the administration of housing, urban planning, and community development."
-9251,"Administration of Housing Programs, Urban Planning, and Community Development",4,Industry group,925,92,no,NULL
+9251,"Administration of Housing Programs, Urban Planning, and Community Development",4,Industry group,925,92,no,
 92511,Administration of Housing Programs,5,NAICS industry,9251,92,no,See industry description for 925110.
 925110,Administration of Housing Programs,6,National industry,92511,92,no,"This industry comprises government establishments primarily engaged in the administration and planning of housing programs.
 
@@ -8649,7 +8649,7 @@ Regional planning and development program administration, public administration
 Urban planning commissions, government
 Zoning boards and commissions, public administration"
 926,Administration of Economic Programs,3,Subsector,92,92,no,The Administration of Economic Programs subsector groups government establishments primarily engaged in the administration of economic programs.
-9261,Administration of Economic Programs,4,Industry group,926,92,no,NULL
+9261,Administration of Economic Programs,4,Industry group,926,92,no,
 92611,Administration of General Economic Programs,5,NAICS industry,9261,92,no,See industry description for 926110.
 926110,Administration of General Economic Programs,6,National industry,92611,92,no,"This industry comprises government establishments primarily engaged in the administration, promotion, and development of economic resources, including business, industry, and tourism.  Included in this industry are government establishments responsible for the development of general statistical data and analyses and promotion of the general economic well-being of the governed area.
 
@@ -8692,13 +8692,13 @@ Securities regulation commissions, public administration
 
 Cross-References."
 927,Space Research and Technology,3,Subsector,92,92,no,"The Space Research and Technology subsector comprises government establishments primarily engaged in the administration and operations of space flights, space research, and space exploration."
-9271,Space Research and Technology,4,Industry group,927,92,no,NULL
+9271,Space Research and Technology,4,Industry group,927,92,no,
 92711,Space Research and Technology,5,NAICS industry,9271,92,no,See industry description for 927110.
 927110,Space Research and Technology,6,National industry,92711,92,no,"This industry comprises government establishments primarily engaged in the administration and operations of space flights, space research, and space exploration.  Included in this industry are government establishments operating space flight centers.
 
 Cross-References."
 928,National Security and International Affairs,3,Subsector,92,92,no,The National Security and International Affairs subsector groups government establishments primarily engaged in national security and international affairs.
-9281,National Security and International Affairs,4,Industry group,928,92,no,NULL
+9281,National Security and International Affairs,4,Industry group,928,92,no,
 92811,National Security,5,NAICS industry,9281,92,no,See industry description for 928110.
 928110,National Security,6,National industry,92811,92,no,"This industry comprises government establishments of the Armed Forces, including the National Guard, primarily engaged in national security and related activities.
 

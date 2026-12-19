@@ -1,12 +1,12 @@
 {
   "name": "naics",
-  "title": "NAICS 2022: US Industry Codes and Titles",
+  "title": "NAICS 2022: North American Industry Codes and Titles",
   "description": "Every code in the 2022 North American Industry Classification System (NAICS), the standard US agencies use to classify businesses: 2,125 codes from 20 sectors down to 1,012 detailed national industries, each with its title, level, parent code, sector and official description. Manufacturing alone holds a third of the detailed industries. From the US Census Bureau.",
   "licenses": [
     {
-      "name": "ODC-PDDL-1.0",
-      "path": "https://opendatacommons.org/licenses/pddl/",
-      "title": "Open Data Commons Public Domain Dedication and License 1.0 (a US federal government work, public domain in the US)"
+      "name": "US-PD",
+      "path": "https://www.usa.gov/government-works",
+      "title": "Public domain: a work of the US federal government"
     }
   ],
   "sources": [
@@ -81,7 +81,7 @@
           {
             "name": "description",
             "type": "string",
-            "description": "Official description, with cross-references and examples where given."
+            "description": "Official description, with cross-references and examples where given; blank for the 154 four-digit groups the source leaves undescribed."
           }
         ]
       }
