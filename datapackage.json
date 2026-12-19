@@ -1,0 +1,182 @@
+{
+  "name": "naics",
+  "title": "NAICS 2022: US Industry Codes and Titles",
+  "description": "Every code in the 2022 North American Industry Classification System (NAICS), the standard US agencies use to classify businesses: 2,125 codes from 20 sectors down to 1,012 detailed national industries, each with its title, level, parent code, sector and official description. Manufacturing alone holds a third of the detailed industries. From the US Census Bureau.",
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/",
+      "title": "Open Data Commons Public Domain Dedication and License 1.0 (a US federal government work, public domain in the US)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Census Bureau, 2022 NAICS Structure",
+      "path": "https://www.census.gov/naics/2022NAICS/2022_NAICS_Structure.xlsx"
+    },
+    {
+      "title": "US Census Bureau, 2022 NAICS Descriptions",
+      "path": "https://www.census.gov/naics/2022NAICS/2022_NAICS_Descriptions.xlsx"
+    },
+    {
+      "title": "US Census Bureau, 2-6 digit 2022 Codes",
+      "path": "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx"
+    },
+    {
+      "title": "North American Industry Classification System",
+      "path": "https://www.census.gov/naics/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "naics-2022",
+      "path": "data/naics-2022.csv",
+      "title": "All 2,125 NAICS 2022 codes with titles, levels, parents and descriptions",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "code"
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "NAICS code, two to six digits; three sectors span a range (31-33, 44-45, 48-49)."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Official title."
+          },
+          {
+            "name": "digits",
+            "type": "integer",
+            "description": "Number of digits, 2 to 6 (2 for the range sectors)."
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "Sector (2 digits), Subsector (3), Industry group (4), NAICS industry (5) or National industry (6)."
+          },
+          {
+            "name": "parent_code",
+            "type": "string",
+            "description": "Code of the level above; blank for sectors."
+          },
+          {
+            "name": "sector_code",
+            "type": "string",
+            "description": "Code of the sector the code belongs to."
+          },
+          {
+            "name": "trilateral",
+            "type": "string",
+            "description": "yes if the code is shared by the US, Canada and Mexico (marked T by the Census Bureau); no if it is US-only detail."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "Official description, with cross-references and examples where given."
+          }
+        ]
+      }
+    },
+    {
+      "name": "sectors",
+      "path": "data/sectors.csv",
+      "title": "Subsectors and detailed industries in each of the 20 NAICS sectors",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "sector_code"
+        ],
+        "fields": [
+          {
+            "name": "sector_code",
+            "type": "string",
+            "description": "Sector code."
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Sector title."
+          },
+          {
+            "name": "subsectors",
+            "type": "integer",
+            "description": "Number of three-digit subsectors."
+          },
+          {
+            "name": "national_industries",
+            "type": "integer",
+            "description": "Number of six-digit national industries, the most detailed level."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "sectors",
+      "title": "Manufacturing holds a third of the 1,012 detailed US industry codes",
+      "description": "Number of six-digit national industries in each NAICS 2022 sector (US Census Bureau).",
+      "resources": [
+        "sectors"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 480,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.national_industries)",
+            "as": "n"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#0369a1"
+        },
+        "encoding": {
+          "y": {
+            "field": "sector",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null,
+              "labelLimit": 330
+            }
+          },
+          "x": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Six-digit industries"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "sector",
+              "title": "Sector"
+            },
+            {
+              "field": "sector_code",
+              "title": "Code"
+            },
+            {
+              "field": "n",
+              "type": "quantitative",
+              "title": "Six-digit industries"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
