@@ -4,7 +4,7 @@ Every code in the 2022 North American Industry Classification System (NAICS), th
 
 - **Manufacturing holds a third of the detailed industries**: 346 of the 1,012 six-digit codes, against 69 for wholesale trade and 64 for agriculture, forestry, fishing and hunting.
 - **Some big parts of the economy get few codes.** Professional, scientific and technical services has 49 six-digit industries; management of companies has 3.
-- **About two in five codes are shared across North America.** 799 of the 2,125 codes are common to the US, Canada and Mexico; the rest is US-only detail, mostly at the six-digit level.
+- **About two in five codes are shared across North America.** 799 of the 2,125 codes are common to the US, Canada and Mexico; Most of the rest are six-digit codes, the level each country sets for itself. That doesn't make them all US-only: 324 of the 1,012 just repeat a shared five-digit code.
 
 ## Data
 
