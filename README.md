@@ -1,4 +1,4 @@
-Every code in the 2022 North American Industry Classification System (NAICS), the standard US federal agencies use to classify businesses by what they do: 2,125 codes, from 20 broad sectors down to 1,012 detailed six-digit industries, each with its title, level, parent code and official description. It is the lookup table needed to join business data from the Census Bureau, the Bureau of Labor Statistics, the Small Business Administration (whose size standards are set by NAICS code) and others.
+US statistics file wedding planners, bail bondsmen and escort services under the same industry. Here is every code in the 2022 North American Industry Classification System (NAICS), the standard US federal agencies use to classify businesses by what they do: 2,125 codes, from 20 broad sectors down to 1,012 detailed six-digit industries, each with its title, level, parent code and official description. It is the lookup table needed to join business data from the Census Bureau, the Bureau of Labor Statistics, the Small Business Administration (whose size standards are set by NAICS code) and others.
 
 ## What stands out
 
